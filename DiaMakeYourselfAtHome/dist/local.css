@@ -1,0 +1,10 @@
+/* Local interaction states that the original React runtime applied with inline styles. */
+#mobile-navigation-menu li,
+#mobile-navigation-menu .pb-24 > * { transition: opacity 0.45s ease, filter 0.45s ease; }
+.site-nav-pill.800\:hidden { transition: height 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+[aria-controls="mobile-navigation-menu"] svg { transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+[data-reveal] { transition: opacity 0.8s ease; }
+[data-reveal].is-hidden { opacity: 0 !important; }
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal].is-hidden { opacity: 1 !important; }
+}

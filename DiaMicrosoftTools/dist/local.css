@@ -1,0 +1,12 @@
+/* Local motion that the original React runtime drove with inline styles. */
+.dw-clock { animation: dw-spin 1s linear infinite; }
+@keyframes dw-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.dw-marquee { animation: dw-marquee 20s linear infinite; }
+@keyframes dw-marquee { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+.dw-roller { transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1); }
+[data-reveal] { transition: opacity 0.8s ease; }
+[data-reveal].is-hidden { opacity: 0 !important; }
+@media (prefers-reduced-motion: reduce) {
+  .dw-clock, .dw-marquee { animation: none; }
+  [data-reveal].is-hidden { opacity: 1 !important; }
+}
