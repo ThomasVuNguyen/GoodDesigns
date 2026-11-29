@@ -1,0 +1,53 @@
+/*
+  Local runtime styles. The source page drove these states with framer-motion;
+  script.js toggles the classes and inline values below instead.
+  Easing tokens come from the source's motion presets:
+    --ease-in-out-quart  cubic-bezier(.77,0,.175,1)  (section reveals, FAQ height)
+    --ease-site          cubic-bezier(.87,0,.13,1)   (menu clip, menu items)
+*/
+:root {
+  --ease-in-out-quart: cubic-bezier(.77, 0, .175, 1);
+  --ease-site: cubic-bezier(.87, 0, .13, 1);
+}
+
+/* Reveal: every element framer faded in starts hidden only when JS is running. */
+.js [data-motion] {
+  opacity: 0;
+  transition: opacity .4s var(--ease-in-out-quart);
+}
+.js [data-motion].is-in { opacity: 1; }
+
+/* Lottie mounts fill their box like the source component. */
+[data-lottie] > svg { display: block; }
+
+/* FAQ answer height. */
+[id^="faq-content-"] { transition: height .4s var(--ease-in-out-quart); }
+
+/* Mobile menu: the blue sheet wipes down, then its three groups fade in. */
+#mobile-navigation-menu { transition: clip-path .4s var(--ease-site); }
+[data-menu-inner] {
+  opacity: 0;
+  transition: opacity .7s var(--ease-in-out-quart);
+}
+[data-menu-item] {
+  opacity: 0;
+  transition: opacity .4s var(--ease-site);
+}
+.menu-open [data-menu-inner] {
+  opacity: 1;
+  transition-duration: .05s;
+  transition-delay: .0625s;
+}
+.menu-open [data-menu-item] { opacity: 1; }
+
+/* Menu / Close button: width follows the label, the label cross-fades. */
+[aria-controls="mobile-navigation-menu"] { transition: width .4s var(--ease-site); }
+[aria-controls="mobile-navigation-menu"] .block { transition: opacity .2s var(--ease-site); }
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-motion] { opacity: 1; transition: none; }
+  [id^="faq-content-"],
+  #mobile-navigation-menu,
+  [data-menu-inner],
+  [data-menu-item] { transition: none !important; }
+}
