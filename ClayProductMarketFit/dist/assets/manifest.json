@@ -1,0 +1,102 @@
+[
+  {
+    "file": "_ploy_static/favicon-e9918b2222ffbe343a5268c65d591a85fc188cd7bbd7c811851c7ef7965fec2b.png",
+    "role": "favicon",
+    "source": "https://makes.clay.com/_ploy_static/favicon-e9918b2222ffbe343a5268c65d591a85fc188cd7bbd7c811851c7ef7965fec2b.png"
+  },
+  {
+    "file": "assets/fonts/035407a8acc8ca39ff50fd6c4f9765f6_roobertitalicsvf.woff2",
+    "role": "referenced from Layout.Cpme4xaB.css",
+    "source": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/69725ade5962e8042ad57236_035407a8acc8ca39ff50fd6c4f9765f6_RoobertItalicsVF.woff2"
+  },
+  {
+    "file": "assets/fonts/roobertvf.woff2",
+    "role": "referenced from Layout.Cpme4xaB.css",
+    "source": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a1e067cbcc79b9f76bb28f5_RoobertVF.woff2"
+  },
+  {
+    "file": "assets/img/clay-primary-logo.avif",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6778506d788ebf16fef48551_Clay%20primary%20logo.avif"
+  },
+  {
+    "file": "assets/ploy/69c1a279bdc65502a77ba6b2-roobertmonovf.woff2",
+    "role": "referenced from Layout.Cpme4xaB.css",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/af73ff68-69c1a279bdc65502a77ba6b2-roobertmonovf.woff2"
+  },
+  {
+    "file": "assets/ploy/6a139c54816a4c51a100918b-noise.webp",
+    "role": "referenced from Layout.Cpme4xaB.css",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/78d422eb-6a139c54816a4c51a100918b-noise.webp"
+  },
+  {
+    "file": "assets/ploy/6a139dd6816a4c51a100cd0c-clay-overlay.webp",
+    "role": "referenced from Layout.Cpme4xaB.css",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/fba7d03e-6a139dd6816a4c51a100cd0c-clay-overlay.webp"
+  },
+  {
+    "file": "assets/ploy/6a1e067cbcc79b9f76bb28f5-roobertvf.woff2",
+    "role": "referenced from Layout.Cpme4xaB.css",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/7201e7a2-6a1e067cbcc79b9f76bb28f5-roobertvf.woff2"
+  },
+  {
+    "file": "assets/ploy/channels4-banner-1-.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/1878eb29-channels4-banner-1-.webp"
+  },
+  {
+    "file": "assets/ploy/channels4-profile.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/3df56ea5-channels4-profile.webp"
+  },
+  {
+    "file": "assets/ploy/group-17.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/0aacec55-group-17.webp"
+  },
+  {
+    "file": "assets/ploy/letter-11.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/fed400c6-letter-11.webp"
+  },
+  {
+    "file": "assets/ploy/masking-19-1.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/d6dad981-masking-19-1.webp"
+  },
+  {
+    "file": "assets/ploy/nmb-pmf-og.webp",
+    "role": "image in /product-market-fit/playbook markup or island props",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/d7fb4f3d-nmb-pmf-og.webp"
+  },
+  {
+    "file": "assets/ploy/untitled-artwork-1-8-1.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/ab9b9473-untitled-artwork-1-8-1.webp"
+  },
+  {
+    "file": "assets/ploy/untitled-artwork-1-8-2.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/3b5fedfa-untitled-artwork-1-8-2.webp"
+  },
+  {
+    "file": "assets/ploy/untitled-artwork-1-9-2.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/7376f3fd-untitled-artwork-1-9-2.webp"
+  },
+  {
+    "file": "assets/ploy/untitled-artwork-1-9-3.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/7591326e-untitled-artwork-1-9-3.webp"
+  },
+  {
+    "file": "assets/ploy/untitled-artwork-1-9-7.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/5674099d-untitled-artwork-1-9-7.webp"
+  },
+  {
+    "file": "assets/ploy/untitled-artwork-2.webp",
+    "role": "referenced from episode-theme.wp6fFbry.js",
+    "source": "https://cdn.ploy.ai/b0c71644-d0ba-4359-a1e9-813c698be86d/user/554782a7-untitled-artwork-2.webp"
+  }
+]
