@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="icon 16x16">
+<mask id="stroke0_0_190" fill="white">
+<path d="M4.21115 6.89443L14.2111 1.89443C15.3373 1.33137 16.6627 1.33137 17.7889 1.89443L27.7889 6.89443C29.144 7.572 30 8.95705 30 10.4721V21.5279C30 23.043 29.144 24.428 27.7889 25.1056L17.7889 30.1056C16.6627 30.6686 15.3373 30.6686 14.2111 30.1056L4.21115 25.1056C2.85601 24.428 2 23.043 2 21.5279V10.4721C2 8.95705 2.85601 7.57199 4.21115 6.89443Z"/>
+</mask>
+<path id="outline" d="M14.2111 1.89443L4.21115 6.89443C2.85601 7.57199 2 8.95705 2 10.4721V21.5279C2 23.043 2.85601 24.428 4.21115 25.1056L14.2111 30.1056C15.3373 30.6686 16.6627 30.6686 17.7889 30.1056L27.7889 25.1056C29.144 24.428 30 23.043 30 21.5279V10.4721C30 8.95705 29.144 7.572 27.7889 6.89443L17.7889 1.89443C16.6627 1.33137 15.3373 1.33137 14.2111 1.89443Z" stroke-width="4" stroke-linejoin="round" stroke="black" style="stroke:black;stroke-opacity:1;" mask="url(#stroke0_0_190)"/>
+<path id="frame, inner" d="M6 10L16 15M16 15L26 10M16 15V27" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="black" style="stroke:black;stroke-opacity:1;"/>
+</g>
+</svg>

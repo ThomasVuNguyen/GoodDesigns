@@ -1,0 +1,90 @@
+{
+  "favicon.ico": {
+    "role": "favicon",
+    "source": "https://playbit.app/favicon.ico"
+  },
+  "site.css": {
+    "role": "shared site stylesheet: Inter face, tokens, header, buttons, wave edge, Q&A, newsletter, footer, 1000/600px breakpoints",
+    "source": "https://playbit.app/static/site.css"
+  },
+  "home.css": {
+    "role": "homepage stylesheet: JetBrains Mono faces, sharing steps, Volumes, Sessions, Development sections, 900/800/700/480px breakpoints",
+    "source": "https://playbit.app/static/home.css"
+  },
+  "InterVariable.ttf": {
+    "role": "Inter variable font, 100–900",
+    "source": "https://playbit.app/static/InterVariable.ttf"
+  },
+  "wave.svg": {
+    "role": "mask for the wavy top edge of each coloured band (.wave::before)",
+    "source": "https://playbit.app/static/wave.svg"
+  },
+  "symbol-light.svg": {
+    "role": "Playbit mark, header (34×24)",
+    "source": "https://playbit.app/static/symbol-light.svg"
+  },
+  "symbol-light-small.svg": {
+    "role": "Playbit mark, footer (22×16)",
+    "source": "https://playbit.app/static/symbol-light-small.svg"
+  },
+  "home/ideas.js": {
+    "role": "rotates the \"Build your own …\" app idea every 3.5s; stops for reduced motion and hidden tabs",
+    "source": "https://playbit.app/static/home/ideas.js"
+  },
+  "home/JetBrainsMonoNL-Regular.woff2": {
+    "role": "JetBrains Mono NL 400, code",
+    "source": "https://playbit.app/static/home/JetBrainsMonoNL-Regular.woff2"
+  },
+  "home/JetBrainsMonoNL-Medium.woff2": {
+    "role": "JetBrains Mono NL 500, code prompts",
+    "source": "https://playbit.app/static/home/JetBrainsMonoNL-Medium.woff2"
+  },
+  "home/copy-session.webp": {
+    "role": "sharing step 2: Alice copies the session link",
+    "source": "https://playbit.app/static/home/copy-session.webp"
+  },
+  "home/join-session.webp": {
+    "role": "sharing step 3: Bob opens the shared list",
+    "source": "https://playbit.app/static/home/join-session.webp"
+  },
+  "home/playbit-mac.webp": {
+    "role": "Volumes: Playbit for Mac volume browser",
+    "source": "https://playbit.app/static/home/playbit-mac.webp"
+  },
+  "home/finder.webp": {
+    "role": "Volumes: Finder window (includes native shadow)",
+    "source": "https://playbit.app/static/home/finder.webp"
+  },
+  "home/files-iphone.webp": {
+    "role": "Volumes: iOS Files",
+    "source": "https://playbit.app/static/home/files-iphone.webp"
+  },
+  "home/volume.svg": {
+    "role": "Volumes: volume icon in the three-device row",
+    "source": "https://playbit.app/static/home/volume.svg"
+  },
+  "home/friday-table.svg": {
+    "role": "Sessions: green Friday card table",
+    "source": "https://playbit.app/static/home/friday-table.svg"
+  },
+  "home/sunday-table.svg": {
+    "role": "Sessions: blue Sunday card table",
+    "source": "https://playbit.app/static/home/sunday-table.svg"
+  },
+  "home/family-notes-mac.webp": {
+    "role": "Sessions: Family Notes on Mac",
+    "source": "https://playbit.app/static/home/family-notes-mac.webp"
+  },
+  "home/family-notes-iphone.webp": {
+    "role": "Sessions: Family Notes on iPhone",
+    "source": "https://playbit.app/static/home/family-notes-iphone.webp"
+  },
+  "home/scorekeeper.webp": {
+    "role": "Development: Scorekeeper app window",
+    "source": "https://playbit.app/static/home/scorekeeper.webp"
+  },
+  "home/social.png": {
+    "role": "og:image",
+    "source": "https://playbit.app/static/home/social.png"
+  }
+}

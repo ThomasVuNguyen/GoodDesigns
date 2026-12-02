@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Playbit — Make software for your people</title>
+    <meta name="description" content="Build thoughtful apps for yourself and the people around you. Playbit takes care of the infrastructure.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://playbit.app/">
+    <meta property="og:title" content="Playbit — Make software for your people">
+    <meta property="og:description" content="Build thoughtful apps for yourself and the people around you. Playbit takes care of the infrastructure.">
+    <meta property="og:image" content="assets/home/social.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="640">
+    <meta property="og:image:alt" content="White Playbit logo on a green background">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="preload" href="assets/InterVariable.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="assets/site.css">
+    <link rel="stylesheet" href="assets/home.css">
+    <script defer src="assets/home/ideas.js"></script>
+</head>
+<body class="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <main id="main">
+        <div class="opening">
+            <div class="wrap">
+                <header class="site-header">
+                    <a class="brand" href="./" aria-label="Playbit home"><img src="assets/symbol-light.svg" width="34" height="24" alt="Playbit"></a>
+                    <nav aria-label="Main"><a href="https://playbit.app/docs/">Docs</a></nav>
+                </header>
+                <section class="intro measure" aria-labelledby="intro-title">
+                    <h1 id="intro-title">Make software for your people.</h1>
+                    <p>Build thoughtful apps for yourself and the people around you.<br>
+                    Apps that work offline, feel at home on your devices, and work together.<br>
+                    Playbit takes care of the infrastructure.</p>
+                    <a class="button" href="https://playbit.app/download/Playbit-macos-arm64.zip">Download for Mac</a>
+                </section>
+                <p class="build-your-own measure">
+                    <span>Build your own</span>
+                    <span class="idea"><span id="app-idea">city builder game</span></span>
+                </p>
+                <section class="foundation measure" aria-labelledby="foundation-title">
+                    <h2 id="foundation-title">Personal software needs a better foundation</h2>
+                    <dl class="features">
+                        <dt>No servers to maintain</dt>
+                        <dd>Apps work locally. Playbit handles synchronization and sharing.</dd>
+                        <dt>Own your data</dt>
+                        <dd>You keep ownership of the content you create with Playbit.</dd>
+                        <dt>Your account key</dt>
+                        <dd>Your account key stays on your devices. Keep a copy somewhere safe.</dd>
+                        <dt>Native user experience</dt>
+                        <dd>Run your app on iOS or macOS, with more platforms coming</dd>
+                        <dt>Low floor, high ceiling </dt>
+                        <dd>Build and share your own apps using the Playbit SDK.</dd>
+                        <dt>Runs everywhere</dt>
+                        <dd>The same Playbit app can run on different devices.</dd>
+                        <dt>Multiplayer built in</dt>
+                        <dd>Your data syncs in real time across devices and participants with low latency</dd>
+                    </dl>
+                </section>
+                <div class="sharing-steps">
+                    <figure>
+                        <pre class="sharing-terminal"><code><span>$ pb init family-notes
+$ edit src/app.rs
+$ pb run</span>
+Built 8Jsn4M92sNs3
+Starting session
+https://playbit.app/s#x8Km7e
+Hot reload watching sources…</code></pre>
+                        <figcaption>Alice creates a new app</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/home/copy-session.webp" width="764" height="660" loading="lazy" alt="Alice clicks Copy Session Link in the Family Notes menu.">
+                        <figcaption>Alice copies the session link</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/home/join-session.webp" width="756" height="660" loading="lazy" alt="Bob opens Family Notes and sees the shared checklist.">
+                        <figcaption>Bob opens the shared list</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+        <section class="volumes wave" aria-labelledby="volumes-title">
+            <div class="wrap">
+                <div class="section-intro">
+                    <h2 id="volumes-title">Volumes</h2>
+                    <div>
+                        <p>Privacy-minded global file systems that span computers.<br>
+                        Automatically synchronized, encrypted and available in all your Playbit apps as a file system. Each can hold structured data as well as plain files. Mount a volume as read-only for an app you might not trust, or disable it entirely in incognito sessions.</p>
+                        <ul class="volume-devices" aria-label="One volume across three devices">
+                            <li><img src="assets/home/volume.svg" width="32" height="32" alt="">Family Photos<span>Lisa’s MacBook</span></li>
+                            <li><img src="assets/home/volume.svg" width="32" height="32" alt="">Family Photos<span>Lisa’s iPhone</span></li>
+                            <li><img src="assets/home/volume.svg" width="32" height="32" alt="">Family Photos<span>Ken’s MacBook</span></li>
+                        </ul>
+                        <p>Volumes are fundamental to Playbit. All persistent app data is stored in a volume. Apps use volumes to store its data, data which you own and which all your apps can be given access to.</p>
+                    </div>
+                </div>
+                <figure class="volume-browser">
+                    <img class="app-window" src="assets/home/playbit-mac.webp" width="2048" height="1120" loading="lazy" alt="Playbit for Mac browsing a key-value store in Anne’s Archive.">
+                    <figcaption>Browse and manage volumes in the Playbit app, with live database changes <span aria-hidden="true">↑</span><br>
+                    Volumes are available in macOS Finder and iOS Files <span aria-hidden="true">↓</span></figcaption>
+                </figure>
+                <div class="device-pair">
+                    <div class="finder-window"><img src="assets/home/finder.webp" width="1488" height="956" loading="lazy" alt="Finder’s Playbit volume with Anne’s Archive expanded. Family Photos and Personal files are collapsed."></div>
+                    <img class="phone-screen" src="assets/home/files-iphone.webp" width="1125" height="2436" loading="lazy" alt="iOS Files showing the same contents of Anne’s Archive.">
+                </div>
+            </div>
+        </section>
+        <section class="sessions wave" aria-labelledby="sessions-title">
+            <div class="wrap">
+                <div class="section-intro">
+                    <h2 id="sessions-title">Sessions</h2>
+                    <p>A session is a place to use an app on your own or with other people. Think of a card game. The app supplies the rules, and each session gives a group its own table.</p>
+                </div>
+                <div class="session-tables">
+                    <figure>
+                        <div class="card-table">
+                            <img src="assets/home/friday-table.svg" width="498" height="231" loading="lazy" alt="An ace of clubs, seven of hearts, and three of diamonds on green felt.">
+                            <ul class="table-players" aria-label="Players">
+                                <li>Alice</li>
+                                <li class="bottom-seat">Bob</li>
+                            </ul>
+                        </div>
+                        <figcaption>Friday table</figcaption>
+                    </figure>
+                    <figure>
+                        <div class="card-table">
+                            <img src="assets/home/sunday-table.svg" width="498" height="231" loading="lazy" alt="A four of spades, nine of diamonds, and king of clubs on blue felt.">
+                            <ul class="table-players blue-table" aria-label="Players">
+                                <li class="left-seat">Jo</li>
+                                <li class="right-seat">Lin</li>
+                                <li class="bottom-seat">Sam</li>
+                            </ul>
+                        </div>
+                        <figcaption>Sunday table</figcaption>
+                    </figure>
+                </div>
+                <div class="section-intro">
+                    <h3>Joining a session</h3>
+                    <p>Alice sends Bob the session link. When Bob opens it, he joins the Friday table on his own device. The game can share the score with everyone at that table and keep each player’s hand private. Both players can close the app and return to the session later.</p>
+                </div>
+                <div class="device-pair">
+                    <div class="family-notes">
+                        <h3>Family Notes</h3>
+                        <p>Alice and Bob use a shared checklist to plan Sunday lunch at Grandma’s.</p>
+                        <figure>
+                            <img class="app-window" src="assets/home/family-notes-mac.webp" width="1020" height="660" loading="lazy" alt="Family Notes on Mac with the shared Sunday lunch checklist and completed items visible.">
+                            <figcaption>Alice’s Mac</figcaption>
+                        </figure>
+                    </div>
+                    <figure>
+                        <img class="phone-screen" src="assets/home/family-notes-iphone.webp" width="1125" height="2436" loading="lazy" alt="The same checklist in Family Notes on iPhone, with matching items checked off.">
+                        <figcaption>Bob’s iPhone 13 mini</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section class="development wave" aria-labelledby="development-title">
+            <div class="wrap">
+                <div class="section-intro">
+                    <h2 id="development-title">Development</h2>
+                    <p>Use <code>pb</code>, the command-line tool included with Playbit for Mac, to build an app in Rust or OCaml. Pick a language and run its commands in a terminal.</p>
+                </div>
+                <div class="command-examples">
+                    <div>
+                        <h3>Rust <code>src/app.rs</code></h3>
+                        <pre><code><span>$</span> pb init Scorekeeper --lang rust
+<span>$</span> cd Scorekeeper
+<span>$</span> pb run</code></pre>
+                    </div>
+                    <div>
+                        <h3>OCaml <code>src/app.ml</code></h3>
+                        <pre><code><span>$</span> pb init Scorekeeper --lang ocaml
+<span>$</span> cd Scorekeeper
+<span>$</span> pb run</code></pre>
+                    </div>
+                </div>
+                <div class="section-intro">
+                    <h3>Live development</h3>
+                    <p><code>pb run</code> watches your source files. Save an edit and Playbit rebuilds the app in the same session. If there’s a compile error, the last working build stays open while you fix it.</p>
+                </div>
+                <div class="scorekeeper-example">
+                    <div>
+                        <h3>By hand</h3>
+                        <p>In your editor, give each player a score. Wire their +5 button to a function that adds five points.</p>
+                        <dl class="code-samples">
+                            <dt>Rust</dt>
+                            <dd><pre><code>fn add_five(score: &amp;mut i32) {
+    *score += 5;
+}</code></pre></dd>
+                            <dt>OCaml</dt>
+                            <dd><pre><code>let add_five score =
+  score := !score + 5</code></pre></dd>
+                        </dl>
+                        <h3>With an AI agent</h3>
+                        <p>Open the project in your coding agent. Playbit’s agent skill shows it how to edit the source, run the app, and try the controls.</p>
+                        <blockquote>“Make a scorekeeper for Alice and Bob. Give each player a +5 button and add a Reset button for the next game.”</blockquote>
+                    </div>
+                    <figure>
+                        <img class="app-window" src="assets/home/scorekeeper.webp" width="784" height="516" loading="lazy" alt="Scorekeeper shows Alice and Bob’s scores, a +5 button for each player, and Reset.">
+                        <figcaption>The OCaml version after five clicks.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section class="questions wave" aria-labelledby="questions-title">
+            <div class="wrap">
+                <div class="measure">
+                    <h2 id="questions-title">Questions &amp; answers</h2>
+                    <dl class="answers">
+                        <dt>Can I build on system x?</dt>
+                        <dd>Playbit developer tools are currently only available for macOS 15 and later. We will bring Playbit to other platforms as soon as we can.</dd>
+                        <dt>Can a friend try my app?</dt>
+                        <dd>Send your friend a <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;display:inline-block;margin:0 0.2rem">
+<path d="M7.5 9.50024C9.70914 9.50024 11.5 11.2911 11.5 13.5002V14.2502C11.4999 14.6643 11.1641 15.0002 10.75 15.0002C10.3359 15.0002 10.0001 14.6643 10 14.2502V13.5002C10 12.1195 8.88071 11.0002 7.5 11.0002H4.5C3.11929 11.0002 2 12.1195 2 13.5002V14.2502C1.99987 14.6643 1.66413 15.0002 1.25 15.0002C0.835868 15.0002 0.500132 14.6643 0.5 14.2502V13.5002C0.5 11.2911 2.29086 9.50024 4.5 9.50024H7.5ZM12 10.2493C12.0002 9.8353 12.3396 9.49191 12.7441 9.57935C14.3194 9.92061 15.4998 11.3219 15.5 12.9993V14.2493C15.5 14.6635 15.1642 14.9993 14.75 14.9993C14.3358 14.9993 14 14.6635 14 14.2493V12.9993C13.9999 12.1535 13.4744 11.4302 12.7324 11.1379C12.3472 10.9861 12 10.6634 12 10.2493ZM6 1.00024C7.933 1.00024 9.5 2.56725 9.5 4.50024C9.49987 6.43313 7.93292 8.00024 6 8.00024C4.06708 8.00024 2.50013 6.43313 2.5 4.50024C2.5 2.56725 4.067 1.00024 6 1.00024ZM9.9873 1.64966C10.0946 1.24966 10.5062 1.01219 10.9062 1.11938C11.6502 1.31881 12.3074 1.75839 12.7764 2.36938C13.2453 2.98061 13.5 3.72984 13.5 4.50024C13.4999 5.27063 13.2453 6.01991 12.7764 6.6311C12.3074 7.24203 11.6501 7.6817 10.9062 7.8811C10.5063 7.98823 10.0947 7.75067 9.9873 7.35083C9.8801 6.95075 10.1175 6.53912 10.5176 6.43188C10.9428 6.31796 11.3189 6.0672 11.5869 5.71802C11.8549 5.36879 11.9999 4.94043 12 4.50024C12 4.06004 11.8549 3.63173 11.5869 3.28247C11.3189 2.93323 10.9428 2.68255 10.5176 2.5686C10.1176 2.46142 9.88025 2.04969 9.9873 1.64966ZM6 2.50024C4.89543 2.50024 4 3.39567 4 4.50024C4.00013 5.6047 4.89551 6.50024 6 6.50024C7.10449 6.50024 7.99987 5.6047 8 4.50024C8 3.39567 7.10457 2.50024 6 2.50024Z" fill="black" style="fill:black;fill-opacity:1;"/>
+</svg> session invitation so they can run the shared app.</dd>
+                        <dt>What’s a session?</dt>
+                        <dd>A session is a place to use an app together, like a game lobby or a group call. Every time you open a Playbit app, you’re in a session. You can use it on your own or invite people by sharing its link. Everyone who joins runs the app on their own device and takes part in the same session.</dd>
+                        <dt>What about AI agents?</dt>
+                        <dd><p>The supplied agent skill, built-in MCP server, and JSON-producing pb CLI support agent-driven development. Give the agent an application brief, then iterate on the result through those interfaces.</p><p>For example, you can ask your bot to “build a two-player boat racer. Give each boat a different color” and it can show you the app visually as it’s being built</p></dd>
+                        <dt>How is data stored?</dt>
+                        <dd>Your app’s data is stored in volumes. A volume can hold files and structured data. Playbit can read a volume’s database when its database key is shared with our service. New volumes created in the Mac sidebar use this setting.</dd>
+                        <dt>How do volumes work?</dt>
+                        <dd>Each volume has one owner, who can share access with other people. Every app session uses a root volume as its default home for data. Changes synchronize between participants, and the data persists beyond the session.</dd>
+                        <dt>How can I store structured data?</dt>
+                        <dd>Playbit offers two different kinds of multiplayer-aware databases: A fundamental key-value store and a structured document database, the latter with full collaborative text editing. Both are ACID and both can have merge strategies fully customized.</dd>
+                        <dt>How does it run on iOS?</dt>
+                        <dd>Your app runs inside Playbit for iOS. The same WebAssembly program runs on each supported platform, with Playbit providing access to the host system. You’ll still want to design your interface for the screen sizes and input methods people will use.</dd>
+                        <dt>Can I change an app while people are using it?</dt>
+                        <dd>Yes. While developing, changes to your code hot reload for everyone in the session. You and a friend can keep playing your game while you change how it works.</dd>
+                        <dt>Is Playbit open source?</dt>
+                        <dd>Everything that runs on your computer is open source and <a href="https://github.com/playbit/playbit">available on GitHub</a>. While our service layer is closed source, the Playbit Access Point protocol is open.</dd>
+                    </dl>
+                </div>
+            </div>
+        </section>
+        <section id="signup" class="newsletter wave" aria-labelledby="signup-title">
+            <div class="wrap section-intro">
+                <h2 id="signup-title">Sign up for the newsletter</h2>
+                <form class="subscribe-form" action="https://playb.us21.list-manage.com/subscribe/post?u=2aa514b093db9dd9ae8563bfc&amp;id=f19f03427f&amp;f_id=002955e1f0" method="post">
+    <div class="subscribe-fields">
+        <input type="text" name="FNAME" id="subscribe-name" autocomplete="name" placeholder="Name (optional)" aria-label="Name (optional)">
+        <input type="email" name="EMAIL" id="subscribe-email" autocomplete="email" placeholder="Email" aria-label="Email" required>
+        <button class="button" type="submit" name="subscribe" value="Subscribe">Subscribe</button>
+    </div>
+    <div class="subscribe-decoy" aria-hidden="true">
+        <input type="text" name="b_2aa514b093db9dd9ae8563bfc_f19f03427f" tabindex="-1" value="" autocomplete="off">
+    </div>
+</form>
+
+            </div>
+        </section>
+        <div class="coral-band wave" aria-hidden="true"></div>
+    </main>
+<footer class="site-footer wave">
+    <div class="footer-inner wrap">
+        <nav aria-label="Footer">
+            <a class="brand" href="./" aria-label="Playbit home"><img src="assets/symbol-light-small.svg" width="22" height="16" alt="Playbit"></a>
+            <a href="https://playbit.app/about/">About</a>
+            <a href="https://playbit.app/help/">Help</a>
+            <a href="https://playbit.app/docs/">Docs</a>
+            <a class="button" href="https://playbit.app/download/Playbit-macos-arm64.zip">Download for Mac</a>
+        </nav>
+        <p class="copyright">© Playbit 2021 – 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>
