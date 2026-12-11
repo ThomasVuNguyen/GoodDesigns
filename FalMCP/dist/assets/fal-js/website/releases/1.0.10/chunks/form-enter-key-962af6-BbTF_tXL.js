@@ -1,0 +1,1 @@
+import{o as t}from"../main.js";function f(){t(function(){document.querySelectorAll('form[disable-enter="true"]').forEach(function(n){n.addEventListener("keypress",function(e){e.key==="Enter"&&e.preventDefault()})})})}export{f as init};

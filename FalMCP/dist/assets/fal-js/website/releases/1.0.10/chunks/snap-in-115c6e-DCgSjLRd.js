@@ -1,0 +1,1 @@
+function o(){const t=document.querySelectorAll("[data-snap-in]"),n=new IntersectionObserver(s=>{s.forEach(e=>{if(e.isIntersecting){const i=[...t].indexOf(e.target)*.15;e.target.style.transitionDelay=`${i}s`,e.target.classList.add("is-visible"),n.unobserve(e.target)}})},{threshold:.4,rootMargin:"0px 0px -20% 0px"});t.forEach(s=>{n.observe(s)})}export{o as init};

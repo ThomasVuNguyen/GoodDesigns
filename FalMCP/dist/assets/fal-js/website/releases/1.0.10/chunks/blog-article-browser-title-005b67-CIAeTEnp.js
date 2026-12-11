@@ -1,0 +1,1 @@
+import{o as i}from"../main.js";function o(){(function(){function e(){var t=document.querySelector(".blog-feature-header h1"),r=t&&t.textContent.trim();r&&(document.title=r+" — fal, Creative Infrastructure for Generative Media")}document.readyState==="loading"?i(e,{once:!0}):e()})()}export{o as init};

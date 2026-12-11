@@ -1,0 +1,1 @@
+import{o}from"../main.js";function n(){o(function(){document.querySelectorAll(".button-group .button-dashed-outline.is-pricing-outline").forEach(function(t){t.setAttribute("preserveAspectRatio","none")})})}export{n as init};

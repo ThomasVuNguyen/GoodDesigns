@@ -1,0 +1,1 @@
+import{o as n}from"../main.js";function o(){(function(){if(document.documentElement.classList.contains("wf-design-mode"))return;var t=" — fal, Creative infrastructure for Generative Media";function e(){document.title&&!document.title.endsWith(t)&&(document.title+=t)}e(),document.readyState==="loading"&&n(e,{once:!0})})()}export{o as init};

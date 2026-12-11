@@ -1,0 +1,1 @@
+import{o as n}from"../main.js";function r(){n(function(){if(!window.AngleMarks)return;const e=Object.keys(AngleMarks.silhouettes).filter(t=>AngleMarks.silhouettes[t].segments>=2);AngleMarks.mount("#angle-mark-pricing",{count:1,silhouette:e[Math.floor(Math.random()*e.length)],colors:["#EC0648","#FFFFFF","#F57EC3"],mode:"free"})},{once:!0})}export{r as init};
