@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script src="/shim.js"></script>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="description" content="Stomp bugs, ship code!" />
+    <link rel="icon" href="/game/game-favicon.svg" type="image/svg+xml" />
+
+    <!--
+      Link previews (Slack, iMessage, social). Crawlers need absolute image URLs. No og:site_name:
+      iMessage strips a leading site name from the title, so "Inspect" turned "Inspect: The Game"
+      into "The Game".
+    -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://inspect.com/game" />
+    <meta property="og:title" content="Inspect: The Game" />
+    <meta property="og:description" content="Stomp bugs, ship code!" />
+    <meta property="og:image" content="https://inspect.com/game/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Inspect: The Game title screen" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://inspect.com/game/og-image.png" />
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+
+    <!--
+      The launch banner is plain HTML styled here, sitting over the game's bottom-left corner, where
+      the game rarely draws anything, on frosted glass tinted with the game behind it, as close to
+      its color as white text allows (`src/launchBanner.ts`). Its badge is Ryu Cement's
+      `badge-static.accent` without pulling Ryu in, and type follows Ryu's s and xs text sizes. It
+      looks the same in light and dark mode, like the game under it.
+    -->
+    <style>
+      /*
+       * ramp.com/inspect fades to its `--black` (#1a1919) before sending players here, so the page
+       * starts on that exact color, from first paint until the veil below fades away.
+       */
+      :root {
+        --page-fade-from: #1a1919;
+      }
+
+      html {
+        background: var(--page-fade-from);
+      }
+
+      .launch-banner {
+        position: fixed;
+        bottom: calc(1rem + env(safe-area-inset-bottom));
+        left: calc(1rem + env(safe-area-inset-left));
+        z-index: 1;
+        display: flex;
+        box-sizing: border-box;
+        max-width: calc(100vw - 2rem - env(safe-area-inset-left) - env(safe-area-inset-right));
+        align-items: center;
+        gap: 0.625rem;
+        padding: 0.375rem 0.75rem 0.375rem 0.375rem;
+        overflow: hidden;
+        border-radius: 0.625rem;
+        --launch-banner-bg: rgb(26 25 25 / 70%);
+        background: var(--launch-banner-bg);
+        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(12px);
+        color: #fff;
+        font:
+          400 0.875rem/1.25rem Lausanne,
+          Inter,
+          Roboto,
+          Arial,
+          sans-serif;
+        text-decoration: none;
+        white-space: nowrap;
+        -webkit-font-smoothing: antialiased;
+        transition: background-color 300ms linear;
+      }
+
+      /* Darker only ever adds contrast, so hovering keeps the tint's contrast. */
+      .launch-banner:hover {
+        background: color-mix(in srgb, var(--launch-banner-bg), #000 20%);
+      }
+
+      .launch-banner:focus-visible {
+        outline: 2px solid #e4f222;
+        outline-offset: 2px;
+      }
+
+      /*
+       * Touch layouts keep this bottom-center. The controls lift only when the banner cannot fit
+       * between them; postSignupGame.ts measures the actual banner so fonts and copy stay clear.
+       */
+      @media (pointer: coarse) {
+        .launch-banner {
+          bottom: calc(24px + env(safe-area-inset-bottom));
+          left: 50%;
+          translate: -50% 0;
+        }
+      }
+
+      /* RyuBadge, size s: regular weight, sentence case, xs text. */
+      .launch-banner-badge {
+        display: inline-flex;
+        flex: none;
+        box-sizing: border-box;
+        height: 1.375rem;
+        align-items: center;
+        padding: 0 0.25rem;
+        border: 1px solid transparent;
+        border-radius: 0.25rem;
+        background: #e4f222;
+        color: #1a1919;
+        font-size: 0.75rem;
+        line-height: 1rem;
+      }
+
+      .launch-banner-arrow {
+        display: inline-block;
+        margin-left: 0.25rem;
+        transition: transform 120ms ease-out;
+      }
+
+      .launch-banner:hover .launch-banner-arrow {
+        transform: translate(1px, -1px);
+      }
+
+      /*
+       * The wording shrinks with the room it has: the full line wherever it fits, then "Build with
+       * Inspect", then, between the controls of the narrowest landscape phones, just "Apply". Touch
+       * screens in landscape measure the gap between the controls (2 × (24px + 160px) plus a little
+       * breathing room) rather than the whole width.
+       */
+      .launch-banner-medium,
+      .launch-banner-short {
+        display: none;
+      }
+
+      @media (max-width: 28rem) {
+        .launch-banner-long {
+          display: none;
+        }
+
+        .launch-banner-medium {
+          display: inline;
+        }
+      }
+
+      @media (pointer: coarse) and (orientation: landscape) {
+        .launch-banner-long {
+          display: inline;
+        }
+
+        .launch-banner-medium {
+          display: none;
+        }
+      }
+
+      @media (pointer: coarse) and (orientation: landscape) and (max-width: 50rem) {
+        .launch-banner-long {
+          display: none;
+        }
+
+        .launch-banner-medium {
+          display: inline;
+        }
+      }
+
+      @media (pointer: coarse) and (orientation: landscape) and (max-width: 40rem) {
+        .launch-banner-medium {
+          display: none;
+        }
+
+        .launch-banner-short {
+          display: inline;
+        }
+      }
+
+      /*
+       * Everything fades in from ramp.com/inspect's dark grey once the game mounts, the launch banner
+       * included: a veil over the whole window, opaque until `#root` gets the game's screen, then
+       * fading away.
+       */
+      #root::after {
+        position: fixed;
+        z-index: 2;
+        inset: 0;
+        background: var(--page-fade-from);
+        content: '';
+        pointer-events: none;
+      }
+
+      #root:not(:empty)::after {
+        opacity: 0;
+        animation: fade-in-veil 1.2s ease-out;
+      }
+
+      @keyframes fade-in-veil {
+        from {
+          opacity: 1;
+        }
+
+        to {
+          opacity: 0;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .launch-banner,
+        .launch-banner-arrow {
+          transition: none;
+        }
+
+        #root:not(:empty)::after {
+          animation: none;
+        }
+      }
+    </style>
+
+    <title>Inspect: The Game</title>
+    <script type="module" crossorigin src="/game/assets/index-CkFdxhAO.js"></script>
+    <link rel="stylesheet" crossorigin href="/game/assets/index-CtqzNwVa.css">
+  </head>
+  <body>
+    <a class="launch-banner" href="https://ramp.com/blog/introducing-inspect" target="_blank">
+      <span class="launch-banner-badge">Early access</span>
+      <span
+        ><span class="launch-banner-long">Ramp builds with Inspect. Now you can too</span
+        ><span class="launch-banner-medium">Build with Inspect</span
+        ><span class="launch-banner-short">Apply</span
+        ><span class="launch-banner-arrow" aria-hidden="true">↗</span></span
+      >
+    </a>
+    <div id="root"></div>
+  </body>
+</html>

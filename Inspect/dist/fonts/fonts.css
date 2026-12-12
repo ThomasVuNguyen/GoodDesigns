@@ -1,0 +1,88 @@
+@font-face {
+  font-family: 'Lausanne';
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/lausanne/lausanne-300/TWKLausanne-300.woff2') format('woff2'),
+    url('/fonts/lausanne/lausanne-300/TWKLausanne-300.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Lausanne';
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+  src: url('/fonts/lausanne/lausanne-300/TWKLausanne-300Italic.woff2') format('woff2'),
+    url('/fonts/lausanne/lausanne-300/TWKLausanne-300Italic.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Lausanne';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/lausanne/lausanne-400/TWKLausanne-400.woff2') format('woff2'),
+    url('/fonts/lausanne/lausanne-400/TWKLausanne-400.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Lausanne';
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url('/fonts/lausanne/lausanne-400/TWKLausanne-400Italic.woff2') format('woff2'),
+    url('/fonts/lausanne/lausanne-400/TWKLausanne-400Italic.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Lausanne';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/lausanne/lausanne-700/TWKLausanne-700.woff2') format('woff2'),
+    url('/fonts/lausanne/lausanne-700/TWKLausanne-700.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Lausanne';
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url('/fonts/lausanne/lausanne-700/TWKLausanne-700Italic.woff2') format('woff2'),
+    url('/fonts/lausanne/lausanne-700/TWKLausanne-700Italic.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Burgess';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/burgess/burgess-400/Burgess-400.woff2') format('woff2'),
+    url('/fonts/burgess/burgess-400/Burgess-400.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'Pacifico';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('https://assets.ramp.com/fonts/pacifico/pacifico-400/Pacifico-400.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: "DancingScript";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("https://assets.ramp.com/fonts/dancingscript/dancingscript-400/DancingScript-400.ttf")
+    format("truetype");
+}
+
+@font-face {
+  font-family: 'MICR';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('https://assets.ramp.com/fonts/micr-encoding/micr-encoding-400/micr-encoding-400.ttf')
+    format('truetype');
+}

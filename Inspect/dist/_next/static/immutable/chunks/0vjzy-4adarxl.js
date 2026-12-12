@@ -1,0 +1,5 @@
+;!function(){try { var e="undefined"!=typeof globalThis?globalThis:"undefined"!=typeof global?global:"undefined"!=typeof window?window:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&((e._debugIds|| (e._debugIds={}))[n]="afe39a5d-3d02-d733-0f9a-7d1b5ef1bfa9")}catch(e){}}();
+(globalThis["TURBOPACK_remote_chunk_loading_global_ramp-dot-com-web"]||(globalThis["TURBOPACK_remote_chunk_loading_global_ramp-dot-com-web"]=[])).push(["object"==typeof document?document.currentScript:void 0,322780,e=>{"use strict";var o=e.i(843476),i=e.i(178761),l=e.i(302641);e.s(["KbEmailCapturePopover",0,function({open:e,text:r,children:c}){return(0,o.jsxs)(i.F,{open:e,children:[c,(0,o.jsx)(i.g,{children:r&&(0,o.jsxs)(i.c,{className:"rounded-md bg-black p-3 shadow-md",children:[(0,o.jsx)(l.f.span,{size:"xs",color:"primaryReverse",leadingTrim:!0,children:r}),(0,o.jsx)(i.j,{className:"fill-black"})]})})]})}])},826813,function(e){e.n(e.i(322780))}]);
+
+//# debugId=afe39a5d-3d02-d733-0f9a-7d1b5ef1bfa9
+//# sourceMappingURL=0hundiw6z7201.js.map
