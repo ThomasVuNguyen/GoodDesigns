@@ -1,0 +1,636 @@
+{
+  "note": "Prime Intellect's 106-second film for its $130M Series A, set to Moderat's 'A New Error'. The whole thing plays on a wall of monitors. It opens on HAL refusing an astronaut, re-scripted as 'Open the model weights, HAL', across a 2×2 block of screens. Then three screens switch off, and for 23 seconds one speaker at a time talks out of a single lit panel. At 0:38 the song drops and all four panels start cutting independently, with one word of the script at a time pinned to the point where they meet. The camera then backs away to show the four were part of a much larger wall, whose screens turn, one by one, into 'OWN YOUR INTELLIGENCE'. The money is never mentioned in the film. The breakdown charts when each panel cuts, shows how the song was re-edited, and samples 13 moves as flip books.",
+  "transcript_kind": "On-screen captions joined into sentences, checked against local speech recognition",
+  "shot_notes": {
+    "0": "An astronaut in a red suit, lit by his instruments, spread over a 2×2 block of monitors. The black gaps between screens cross his face, so the wall is established before anyone speaks.",
+    "1": "'OPEN THE MODEL WEIGHTS, HAL'. The pod-bay scene from 2001: A Space Odyssey with one phrase swapped. The caption is small white capitals on a black tag, the only type style until the ending.",
+    "4": "HAL answers over the empty ship: 'I'M SORRY DAVE'. The white room is a hard change from the red cockpit, and nothing in it moves.",
+    "8": "HAL's eye across all four screens, its bright center almost exactly where they meet. That crossing point will later hold every caption.",
+    "9": "'FRONTIER RESEARCH'. The joke is finished in a held shot, six seconds with no cut.",
+    "14": "The top-left screen goes dark first. The others follow at quarter-second steps, clearing the wall down to one panel as the music starts.",
+    "15": "Three screens off. The astronaut's face, whole again inside the bottom-left panel, at a quarter of its size.",
+    "16": "'FEAR-BASED', then 'MARKETING', 'HAS', 'WON'. A new voice speaks over the silent face, and captions switch from phrases to single words.",
+    "18": "The first handoff: a burst of overexposure and scan lines as the picture lands in the opposite corner.",
+    "19": "A podcast clip in the top right, with a camcorder battery icon added in its corner. Three quarters of the frame is black.",
+    "23": "The same burst on the way out, with 'AUTHORITIES?' still up. The question is answered from the panel below.",
+    "24": "Bottom right: 'It's people who think…'. A different interview finishes the first speaker's thought, so two clips play as a conversation.",
+    "28": "Top left, and the first person to look down the lens: 'TO WHAT OR TO WHOM SHOULD THE AI'S BE ALIGNED?'",
+    "31": "Bottom left, a webcam. 'I'm not scared of AI.' Each speaker has now taken a corner, and the light has visited all four.",
+    "37": "'FOR' 'OUR' 'OWN' 'GOOD', each word in quotation marks on its own card, matching his air quotes.",
+    "38": "The drop. A dune ridge runs from the left screen into a different dune on the right, joined at the bezel.",
+    "39": "Rock, circuit and canyon. The top-right panel flicks through chip photographs about six times a second while the desert beside it barely moves.",
+    "40": "A silicon wafer under a desert. The caption has moved to the crossing point of the four screens and stays there.",
+    "41": "A motion-capture skeleton runs above an ape walking upright. 'ECOSYSTEM'.",
+    "42": "A runner made of green dots, two panels tall, beside a brain scan filled with circuitry.",
+    "43": "A blue figure leaves the left screen for the right one while the runner below breaks into a trail.",
+    "44": "Night traffic across the bottom two screens on 'SAFER' 'PATH', with the figure tumbling above.",
+    "45": "A pale bloom grows from the center across three screens on 'COUNTERBALANCE'. The fourth cuts to two people in a car.",
+    "47": "'COMPANIES': a man testifying at a microphone, a grid of eyes, and a figure facing a field of light.",
+    "48": "One green eye across the top pair, held for about a second: a rest between two sentences.",
+    "51": "'CORPORATIONS' over a cold blue face in a headset and the back of an operator's head.",
+    "52": "'HANDS'. Green grass and a speaker on a stage; the palette warms as the line turns to 'all of us'.",
+    "54": "No caption, four skies. A cockpit, a daytime moon and a jet's trail leave a breath in the script.",
+    "56": "'TO BE' 'VERY' 'MULTIPOLAR', over radio dishes and the Milky Way.",
+    "57": "'MULTIPOLAR': orbit diagrams and satellite links, the word drawn as a network.",
+    "61": "'FIRMS'. The next speaker appears in one panel of an aerial view, treated as one more clip instead of a new scene.",
+    "63": "'I WANT TO OWN MY DATA': a reader with a tablet beside points of light on water.",
+    "64": "A figure standing before a wall of images, itself split over two screens. The film pictures its own format.",
+    "66": "'ALPHA' ends on four full-wall pictures in a third of a second. This pink infrared valley holds for two or three frames.",
+    "67": "The answer to the burst: a jump from a capsule at the edge of space, falling away for a second with two screens dark and no words.",
+    "68": "A branching growth pattern mirrored over two panels, a chip and a heat map, on 'SCIENCE'.",
+    "69": "'DISCOVERY'. A keynote with 'Blackwell' behind the presenter, the one product name the film lets in.",
+    "70": "Machine vision of a street, a robot workshop and a ball-and-stick form on a lawn.",
+    "72": "'ARTIFICIALIZING'. A head of hair from behind, mirrored by the bezel. The wall has begun to shrink from the edges of the frame.",
+    "73": "A humanoid robot mid-vault over two panels, with a depth-camera view beside it.",
+    "74": "'ITSELF': dot patterns grow over the picture until the wall looks like the inside of a machine.",
+    "75": "'INTELLIGENCE', and the person saying it, in one panel among squares that keep subdividing.",
+    "77": "'PEOPLE' 'MADE' 'AI'. A video call with earphones, given the same space as every other source.",
+    "79": "'IMPACTED BY AI' over someone sitting on a fence looking at a field, the calmest picture in the film.",
+    "82": "'IN AI', the last words spoken. A hooded figure in front of a light, and faint new screens showing past the edges.",
+    "83": "Launch. One rocket across all four screens, the first full-wall picture since the infrared valley.",
+    "86": "A capsule window over Earth. The pull-back now shows neighbors on every side, HAL's eye at the left.",
+    "88": "The first letters, 'IGE', replace a picture. The word is cut by the edges of its own screen.",
+    "90": "Letters and footage share the wall: a rocket, a warehouse, a field, and pieces of two words.",
+    "92": "Clips seen earlier are now single tiles. Screens go dark or turn to type at different moments.",
+    "94": "Two words almost whole, with a silhouette still standing in for 'NT'.",
+    "95": "'OWN YOUR INTELLIGENCE'. The last pictures are off, and the type is broken by bezels six screens across.",
+    "97": "The letters surge to blue-white just before the power cuts, like an old tube.",
+    "98": "'PRIMEINTELLECT.AI', very small, alone on black.",
+    "103": "The mark by itself for the last four seconds, over the tail of the song."
+  },
+  "motion_intro": "The movement is mostly in the edit. Until 1:12 the camera on the wall does not move at all; panels switch, tear, flash and trade places inside a fixed grid. Then one slow pull-back runs for more than twenty seconds under everything else. The sequences below follow the wall going dark, the handoffs between corners, the drop, the fastest burst, and the pull-back into type.",
+  "motion": [
+    {
+      "id": "hal-cuts",
+      "start": 2.0,
+      "end": 9.0,
+      "fps": 2,
+      "title": "Three locked shots",
+      "tags": [
+        "held shots",
+        "match to grid"
+      ],
+      "text": "The film starts slowly on purpose. Three near-still pictures, the astronaut, the empty ship and HAL's eye, fill 14 seconds with two hard cuts at 2.92 and 8.04. All four panels cut together, so for now the wall behaves as one screen."
+    },
+    {
+      "id": "shutdown",
+      "start": 14.0,
+      "end": 15.4,
+      "fps": 10,
+      "title": "The wall switches off, one screen at a time",
+      "tags": [
+        "panel by panel",
+        "music entrance"
+      ],
+      "text": "Top left goes at about 14.4, top right at about 14.5, bottom right by 14.7. HAL's eye is left as a corner of red, then becomes the astronaut at about 14.9. The song's first notes arrive with the first dark screen."
+    },
+    {
+      "id": "handoff",
+      "start": 18.0,
+      "end": 18.8,
+      "fps": 12,
+      "title": "The handoff between corners",
+      "tags": [
+        "glitch",
+        "overexposure",
+        "position change"
+      ],
+      "text": "The outgoing picture tears into scan lines and blows out toward white; at 18.36 the next one arrives in the opposite corner just as torn and settles in a few frames. The same burst is used at 23.56, 27.64 and 31.20, so moving to a new corner always looks like a signal being switched."
+    },
+    {
+      "id": "handoff-2",
+      "start": 30.9,
+      "end": 31.5,
+      "fps": 25,
+      "title": "The same burst, frame by frame",
+      "tags": [
+        "glitch",
+        "source rate"
+      ],
+      "text": "At the film's own 25 frames a second: the clean face, then scan lines from about 31.08, a white-out by 31.16, and the next speaker torn at 31.20 and clean by 31.28. About five frames in all. The next caption comes up a frame before the picture does, so the words pull you across."
+    },
+    {
+      "id": "drop",
+      "start": 37.2,
+      "end": 40.4,
+      "fps": 8,
+      "title": "The drop: one panel becomes four",
+      "tags": [
+        "build",
+        "music drop",
+        "joined horizons"
+      ],
+      "text": "The last word, 'good', runs over a sunset in the speaker's own panel. A dune replaces it, and at 38.28 a second dune lights beside it, its ridge lined up with the first. The song jumps by about 20 dB here. A third panel starts flicking through chips at 38.56 and the fourth joins at 39.2."
+    },
+    {
+      "id": "evolution",
+      "start": 41.0,
+      "end": 43.4,
+      "fps": 10,
+      "title": "Running, four ways",
+      "tags": [
+        "match on motion",
+        "subject across panels"
+      ],
+      "text": "An ape stands up and walks as a motion-capture skeleton runs above it. By 42.3 the runner is a two-panel figure made of green dots, then a trail of its own poses, then a wooden mannequin and a small blue simulation. The clips share nothing but the act of walking and running, and that carries the change from biology to machines."
+    },
+    {
+      "id": "bloom",
+      "start": 44.9,
+      "end": 47.6,
+      "fps": 8,
+      "title": "A bloom, a crystal and a mirror field",
+      "tags": [
+        "growth",
+        "staggered cuts"
+      ],
+      "text": "At 45.24 a pale form grows from the center over three screens on 'counterbalance'. The panels then leave it one at a time, for mushrooms, a crystal and rings of mirrors, so no single cut ends the shot."
+    },
+    {
+      "id": "alpha-burst",
+      "start": 66.0,
+      "end": 68.0,
+      "fps": 12.5,
+      "title": "Four pictures in a third of a second, then a fall",
+      "tags": [
+        "flash cuts",
+        "contrast of pace",
+        "full wall"
+      ],
+      "text": "On 'alpha' the whole wall flashes a wireframe head, an infrared valley, figures drawn in text and a colored haze, all between 66.40 and 66.72. Straight after, a jumper leaves a capsule and drops down the left-hand panels for a second while the right side stays dark. The fall feels long because of what came before it."
+    },
+    {
+      "id": "subdivide",
+      "start": 73.6,
+      "end": 76.4,
+      "fps": 8,
+      "title": "Dots, squares, neurons",
+      "tags": [
+        "generative pattern",
+        "layering"
+      ],
+      "text": "On 'artificialization itself' a dotted pattern eats across a circuit board and a robot's vault. By 75 it is a field of squares that keep dividing. 'Intelligence' lands on the pattern and the person saying it, then the caption clears over ice."
+    },
+    {
+      "id": "pullback-start",
+      "start": 80.5,
+      "end": 87.5,
+      "fps": 2,
+      "title": "The camera backs away",
+      "tags": [
+        "slow pull-back",
+        "reveal"
+      ],
+      "text": "The pull-back starts near 72 seconds, so slowly that you notice only when strips of other screens appear at the edges around 82. It keeps going under a rocket launch, a spacewalk and a capsule window. The four panels you have watched for a minute turn out to be the middle of a wall."
+    },
+    {
+      "id": "letters",
+      "start": 87.5,
+      "end": 95.5,
+      "fps": 2,
+      "title": "Footage turns into type",
+      "tags": [
+        "tile by tile",
+        "type reveal",
+        "decelerating"
+      ],
+      "text": "'IGE' appears at about 88, 'YO' at 89, 'OWN' from 89.5. Each screen that stops showing footage either goes dark or takes its fragment of a letter. Because the pieces come out of order you try to read the line for about five seconds before it is whole, at around 94.5."
+    },
+    {
+      "id": "power-off",
+      "start": 96.6,
+      "end": 98.8,
+      "fps": 10,
+      "title": "Surge, then off",
+      "tags": [
+        "light",
+        "CRT power-off"
+      ],
+      "text": "The letters brighten from grey to blue-white from about 97, streaks spill down the wall, and by 98.2 everything has dropped to black. The address fades up at about 98.4 in the same monospaced face at a fraction of the size."
+    },
+    {
+      "id": "mark",
+      "start": 101.4,
+      "end": 103.0,
+      "fps": 10,
+      "title": "The mark",
+      "tags": [
+        "logo",
+        "fade through black"
+      ],
+      "text": "The address fades by about 101.9. The mark comes up from a blurred glow at 102.0 and is sharp by 102.4. It then holds without moving to the end."
+    }
+  ],
+  "craft": {
+    "lede": [
+      "A funding announcement that never mentions the funding. Prime Intellect had $130 million to announce, and the film spends its 106 seconds on the argument behind it: who should control AI. The raise is left to the post. What you see is a wall of monitors, a famous scene with one phrase changed, around ten borrowed voices, and a slogan the wall itself spells out.",
+      "The idea to study is the grid. The 2×2 block is a stage, a way to pass a conversation between people who were never in a room together, an editing machine that can run four cuts at once, and finally a reveal. One device does the work of set, transition, montage and title card, and it changes job each time the song changes."
+    ],
+    "map": {
+      "lanes": [
+        {
+          "id": "story",
+          "segments": [
+            {
+              "start": 0,
+              "end": 14.4,
+              "label": "HAL refuses",
+              "note": "The pod-bay scene, about model weights."
+            },
+            {
+              "start": 14.4,
+              "end": 38.2,
+              "label": "The fear",
+              "note": "Who are the trusted authorities?"
+            },
+            {
+              "start": 38.2,
+              "end": 53.4,
+              "label": "The case for open source"
+            },
+            {
+              "start": 53.4,
+              "end": 66.7,
+              "label": "Many models, owned"
+            },
+            {
+              "start": 66.7,
+              "end": 83,
+              "label": "A new era, for everyone"
+            },
+            {
+              "start": 83,
+              "end": 95,
+              "label": "Launch and pull-back"
+            },
+            {
+              "start": 95,
+              "end": 106.4,
+              "label": "The slogan, the address, the mark"
+            }
+          ]
+        },
+        {
+          "id": "voices",
+          "segments": [
+            {
+              "start": 1,
+              "end": 14,
+              "label": "HAL and Dave",
+              "kind": "archival",
+              "note": "Re-scripted lines."
+            },
+            {
+              "start": 16.2,
+              "end": 38.1,
+              "label": "Voices, one corner each",
+              "kind": "archival",
+              "note": "Clips cut to answer each other."
+            },
+            {
+              "start": 40.4,
+              "end": 53.2,
+              "label": "Open source",
+              "kind": "archival"
+            },
+            {
+              "start": 54.9,
+              "end": 66.6,
+              "label": "Multipolar; own the model",
+              "kind": "archival"
+            },
+            {
+              "start": 67.7,
+              "end": 82.9,
+              "label": "A new era; a say in AI",
+              "kind": "archival"
+            },
+            {
+              "start": 88,
+              "end": 98,
+              "label": "'OWN YOUR INTELLIGENCE'",
+              "kind": "text"
+            },
+            {
+              "start": 98.4,
+              "end": 101.9,
+              "label": "Address",
+              "kind": "text"
+            }
+          ]
+        },
+        {
+          "id": "sound",
+          "segments": [
+            {
+              "start": 0,
+              "end": 14.4,
+              "label": "Dialogue in near silence",
+              "kind": "silence"
+            },
+            {
+              "start": 14.4,
+              "end": 38,
+              "label": "'A New Error', held low",
+              "kind": "music",
+              "note": "About 9–11 dB under the voices."
+            },
+            {
+              "start": 38,
+              "end": 83,
+              "label": "The drop",
+              "kind": "music",
+              "note": "About 20 dB louder, now over the voices."
+            },
+            {
+              "start": 83,
+              "end": 95,
+              "label": "Full song, no speech",
+              "kind": "music"
+            },
+            {
+              "start": 95,
+              "end": 106.4,
+              "label": "Fade out",
+              "kind": "music"
+            }
+          ]
+        },
+        {
+          "id": "picture",
+          "segments": [
+            {
+              "start": 0,
+              "end": 14.4,
+              "label": "One picture, four screens",
+              "kind": "archive"
+            },
+            {
+              "start": 14.4,
+              "end": 38.2,
+              "label": "One lit panel",
+              "kind": "archive"
+            },
+            {
+              "start": 38.2,
+              "end": 83,
+              "label": "Four panels, separate cuts",
+              "kind": "stock"
+            },
+            {
+              "start": 83,
+              "end": 95,
+              "label": "Rocket to wall",
+              "kind": "stock"
+            },
+            {
+              "start": 95,
+              "end": 106.4,
+              "label": "Type and logo",
+              "kind": "title"
+            }
+          ]
+        }
+      ]
+    },
+    "aspects": [
+      {
+        "id": "frames",
+        "title": "Four screens, four edits",
+        "paragraphs": [
+          "Most split-screen films cut every panel together. This one gives each panel its own edit. Between 0:38 and 1:23 the four screens change picture about 325 times, roughly seven changes a second. That should be unreadable, and it isn't, because about six times in ten only one panel changes. The other three hold, so there is always something still to rest on.",
+          "The grid is also used as empty space. More than two panels are lit most of the time, but the film is quick to switch one off: all four carry a picture only about a third of the time in that stretch. Black panels act like rests. They give the eye a direction, and they make the few full-wall pictures (the infrared valley, the rocket) feel large.",
+          "Panels are joined by shape instead of subject. A dune ridge continues into a different dune, a runner is stacked over two screens, an eye or a head of hair is split down the bezel. When two neighbors agree for half a second, the wall reads as designed and not random.",
+          "The cuts are not locked to the beat. A tempo estimate puts the music near 110 BPM, and 18 of the 75 full-frame cuts land within 70 ms of a beat, which is what chance would give. What does line up with the song is structure: the wall goes dark as it starts, and opens up as it drops."
+        ],
+        "figure": {
+          "svg": "<svg viewBox=\"0 0 860 268\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"When each of the four panels is lit and when it changes picture, from 0:00 to 1:26\" font-family=\"-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif\"><text x=\"99.0\" y=\"16\" font-size=\"11.5\" fill=\"#151412\">One picture</text><line x1=\"96.0\" y1=\"6\" x2=\"96.0\" y2=\"236\" stroke=\"#b8b2a6\" stroke-width=\"1\"/><text x=\"224.9\" y=\"16\" font-size=\"11.5\" fill=\"#151412\">One panel at a time</text><line x1=\"221.9\" y1=\"6\" x2=\"221.9\" y2=\"236\" stroke=\"#b8b2a6\" stroke-width=\"1\"/><text x=\"427.8\" y=\"16\" font-size=\"11.5\" fill=\"#151412\">All four, each on its own cuts</text><line x1=\"424.8\" y1=\"6\" x2=\"424.8\" y2=\"236\" stroke=\"#b8b2a6\" stroke-width=\"1\"/><text x=\"728.6\" y=\"16\" font-size=\"11.5\" fill=\"#151412\">Pulling back</text><line x1=\"725.6\" y1=\"6\" x2=\"725.6\" y2=\"236\" stroke=\"#b8b2a6\" stroke-width=\"1\"/><text x=\"86\" y=\"54\" font-size=\"12\" fill=\"#6f6a60\" text-anchor=\"end\">Top left</text><rect x=\"96\" y=\"30\" width=\"752\" height=\"40\" fill=\"#24211d\"/><rect x=\"96.3\" y=\"30\" width=\"125.2\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"337.7\" y=\"30\" width=\"31.1\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"438.8\" y=\"30\" width=\"9.8\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"455.9\" y=\"30\" width=\"26.2\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"491.6\" y=\"30\" width=\"8.0\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"508.0\" y=\"30\" width=\"5.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"518.5\" y=\"30\" width=\"42.3\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"562.9\" y=\"30\" width=\"11.2\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"582.9\" y=\"30\" width=\"4.9\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"593.4\" y=\"30\" width=\"19.9\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"617.9\" y=\"30\" width=\"27.3\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"646.9\" y=\"30\" width=\"43.0\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"691.3\" y=\"30\" width=\"5.9\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"710.5\" y=\"30\" width=\"5.2\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"723.5\" y=\"30\" width=\"45.5\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"776.3\" y=\"30\" width=\"27.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"807.4\" y=\"30\" width=\"6.3\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"815.1\" y=\"30\" width=\"32.9\" height=\"40\" fill=\"#e9a45c\"/><path d=\"M96.3 30v40M121.5 30v40M166.3 30v40M221.6 30v40M337.7 30v40M368.8 30v40M438.8 30v40M443.7 30v40M445.1 30v40M446.1 30v40M448.6 30v40M465.4 30v40M466.4 30v40M475.5 30v40M482.1 30v40M491.6 30v40M499.6 30v40M508.0 30v40M509.1 30v40M510.5 30v40M511.5 30v40M512.6 30v40M513.6 30v40M518.5 30v40M528.0 30v40M532.5 30v40M534.6 30v40M538.5 30v40M541.6 30v40M550.7 30v40M558.7 30v40M559.8 30v40M560.8 30v40M562.9 30v40M571.3 30v40M574.1 30v40M582.9 30v40M587.8 30v40M593.4 30v40M601.1 30v40M613.3 30v40M617.9 30v40M629.7 30v40M633.2 30v40M639.2 30v40M645.1 30v40M646.9 30v40M648.3 30v40M658.4 30v40M668.2 30v40M674.2 30v40M677.3 30v40M679.1 30v40M689.9 30v40M691.3 30v40M697.3 30v40M710.5 30v40M715.8 30v40M723.5 30v40M725.6 30v40M732.2 30v40M735.7 30v40M741.0 30v40M743.1 30v40M745.2 30v40M749.0 30v40M750.1 30v40M751.5 30v40M760.2 30v40M769.0 30v40M776.3 30v40M787.5 30v40M794.8 30v40M796.2 30v40M797.6 30v40M803.9 30v40M807.4 30v40M810.6 30v40M813.7 30v40M815.1 30v40M822.1 30v40M824.2 30v40M833.0 30v40M836.5 30v40M841.0 30v40M842.1 30v40M843.5 30v40M844.9 30v40M846.3 30v40\" stroke=\"#7a2412\" stroke-width=\"1.1\"/><text x=\"86\" y=\"106\" font-size=\"12\" fill=\"#6f6a60\" text-anchor=\"end\">Top right</text><rect x=\"96\" y=\"82\" width=\"752\" height=\"40\" fill=\"#24211d\"/><rect x=\"96.3\" y=\"82\" width=\"126.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"256.5\" y=\"82\" width=\"45.5\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"433.2\" y=\"82\" width=\"11.9\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"450.0\" y=\"82\" width=\"59.8\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"516.1\" y=\"82\" width=\"11.5\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"531.8\" y=\"82\" width=\"2.1\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"536.7\" y=\"82\" width=\"49.3\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"587.8\" y=\"82\" width=\"5.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"600.4\" y=\"82\" width=\"22.0\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"629.7\" y=\"82\" width=\"23.8\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"654.9\" y=\"82\" width=\"12.2\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"676.6\" y=\"82\" width=\"2.8\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"689.9\" y=\"82\" width=\"20.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"717.5\" y=\"82\" width=\"14.7\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"736.4\" y=\"82\" width=\"61.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"803.9\" y=\"82\" width=\"5.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"813.7\" y=\"82\" width=\"34.3\" height=\"40\" fill=\"#e9a45c\"/><path d=\"M121.5 82v40M166.3 82v40M223.0 82v40M256.5 82v40M258.3 82v40M288.7 82v40M301.0 82v40M302.0 82v40M433.2 82v40M434.6 82v40M436.0 82v40M437.4 82v40M438.8 82v40M440.2 82v40M441.6 82v40M445.1 82v40M450.0 82v40M456.6 82v40M461.9 82v40M468.5 82v40M472.0 82v40M475.5 82v40M486.3 82v40M491.6 82v40M494.7 82v40M499.6 82v40M509.8 82v40M516.1 82v40M518.5 82v40M526.9 82v40M531.8 82v40M533.9 82v40M536.7 82v40M538.5 82v40M540.6 82v40M541.6 82v40M548.6 82v40M550.7 82v40M559.1 82v40M561.5 82v40M564.7 82v40M574.1 82v40M586.0 82v40M587.8 82v40M593.4 82v40M600.4 82v40M606.7 82v40M613.3 82v40M615.1 82v40M616.8 82v40M620.3 82v40M622.4 82v40M629.7 82v40M641.3 82v40M645.1 82v40M650.0 82v40M653.5 82v40M654.9 82v40M667.2 82v40M676.6 82v40M679.4 82v40M689.9 82v40M691.0 82v40M692.4 82v40M694.1 82v40M695.2 82v40M696.9 82v40M697.9 82v40M699.0 82v40M700.0 82v40M706.7 82v40M710.5 82v40M717.5 82v40M718.9 82v40M720.3 82v40M725.9 82v40M732.2 82v40M736.4 82v40M741.0 82v40M750.8 82v40M752.2 82v40M753.6 82v40M760.6 82v40M765.5 82v40M774.2 82v40M776.3 82v40M788.2 82v40M789.2 82v40M791.0 82v40M792.7 82v40M794.1 82v40M797.6 82v40M803.9 82v40M807.4 82v40M809.5 82v40M813.7 82v40M822.1 82v40M824.2 82v40M833.0 82v40M836.5 82v40M838.9 82v40M842.1 82v40M844.9 82v40\" stroke=\"#7a2412\" stroke-width=\"1.1\"/><text x=\"86\" y=\"158\" font-size=\"12\" fill=\"#6f6a60\" text-anchor=\"end\">Bottom left</text><rect x=\"96\" y=\"134\" width=\"752\" height=\"40\" fill=\"#24211d\"/><rect x=\"96.3\" y=\"134\" width=\"160.9\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"368.8\" y=\"134\" width=\"70.0\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"441.6\" y=\"134\" width=\"23.8\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"466.8\" y=\"134\" width=\"9.8\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"482.1\" y=\"134\" width=\"54.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"542.3\" y=\"134\" width=\"58.8\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"622.4\" y=\"134\" width=\"8.0\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"631.8\" y=\"134\" width=\"16.4\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"658.4\" y=\"134\" width=\"65.1\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"725.9\" y=\"134\" width=\"29.4\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"758.1\" y=\"134\" width=\"55.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"816.2\" y=\"134\" width=\"4.9\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"823.9\" y=\"134\" width=\"24.1\" height=\"40\" fill=\"#e9a45c\"/><path d=\"M96.3 134v40M121.5 134v40M166.3 134v40M225.8 134v40M257.2 134v40M368.8 134v40M424.4 134v40M427.9 134v40M438.8 134v40M441.6 134v40M442.6 134v40M443.7 134v40M445.1 134v40M446.5 134v40M447.9 134v40M450.7 134v40M457.0 134v40M460.8 134v40M461.9 134v40M462.9 134v40M464.3 134v40M465.4 134v40M476.5 134v40M482.1 134v40M494.7 134v40M503.5 134v40M508.0 134v40M516.1 134v40M518.5 134v40M525.9 134v40M526.9 134v40M528.0 134v40M533.6 134v40M535.0 134v40M536.7 134v40M551.7 134v40M558.7 134v40M560.8 134v40M565.0 134v40M571.3 134v40M574.1 134v40M578.3 134v40M587.8 134v40M593.4 134v40M601.1 134v40M622.4 134v40M623.8 134v40M630.4 134v40M631.8 134v40M634.6 134v40M639.9 134v40M648.3 134v40M658.4 134v40M665.1 134v40M668.9 134v40M684.3 134v40M691.3 134v40M697.3 134v40M705.3 134v40M710.5 134v40M715.4 134v40M717.5 134v40M719.3 134v40M723.5 134v40M725.9 134v40M732.9 134v40M736.4 134v40M741.7 134v40M743.1 134v40M745.9 134v40M749.0 134v40M750.1 134v40M751.1 134v40M752.2 134v40M753.2 134v40M754.3 134v40M755.3 134v40M758.1 134v40M763.4 134v40M767.2 134v40M768.6 134v40M784.3 134v40M792.7 134v40M797.6 134v40M807.4 134v40M813.7 134v40M816.2 134v40M821.1 134v40M823.9 134v40M824.9 134v40M830.2 134v40M836.5 134v40M837.9 134v40M838.9 134v40M841.0 134v40M842.1 134v40M843.5 134v40M844.9 134v40\" stroke=\"#7a2412\" stroke-width=\"1.1\"/><text x=\"86\" y=\"210\" font-size=\"12\" fill=\"#6f6a60\" text-anchor=\"end\">Bottom right</text><rect x=\"96\" y=\"186\" width=\"752\" height=\"40\" fill=\"#24211d\"/><rect x=\"96.3\" y=\"186\" width=\"128.0\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"302.0\" y=\"186\" width=\"35.7\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"430.7\" y=\"186\" width=\"14.3\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"450.7\" y=\"186\" width=\"7.0\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"461.2\" y=\"186\" width=\"19.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"482.1\" y=\"186\" width=\"36.4\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"525.5\" y=\"186\" width=\"9.4\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"536.7\" y=\"186\" width=\"5.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"548.6\" y=\"186\" width=\"16.1\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"571.3\" y=\"186\" width=\"35.3\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"613.3\" y=\"186\" width=\"17.1\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"631.8\" y=\"186\" width=\"7.7\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"641.6\" y=\"186\" width=\"5.2\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"648.3\" y=\"186\" width=\"1.7\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"652.8\" y=\"186\" width=\"26.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"686.8\" y=\"186\" width=\"39.2\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"741.0\" y=\"186\" width=\"20.3\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"768.3\" y=\"186\" width=\"25.9\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"795.5\" y=\"186\" width=\"18.2\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"815.1\" y=\"186\" width=\"6.6\" height=\"40\" fill=\"#e9a45c\"/><rect x=\"823.2\" y=\"186\" width=\"24.8\" height=\"40\" fill=\"#e9a45c\"/><path d=\"M96.3 186v40M121.5 186v40M166.3 186v40M224.4 186v40M302.0 186v40M315.0 186v40M319.2 186v40M336.6 186v40M337.7 186v40M430.7 186v40M437.4 186v40M443.0 186v40M445.1 186v40M450.7 186v40M457.7 186v40M461.2 186v40M480.7 186v40M482.1 186v40M494.7 186v40M499.6 186v40M509.4 186v40M518.5 186v40M527.6 186v40M531.8 186v40M532.9 186v40M533.9 186v40M535.0 186v40M536.7 186v40M538.8 186v40M542.3 186v40M548.6 186v40M550.0 186v40M558.0 186v40M560.5 186v40M564.7 186v40M571.3 186v40M574.1 186v40M587.8 186v40M593.4 186v40M595.5 186v40M597.6 186v40M599.3 186v40M600.4 186v40M606.7 186v40M613.3 186v40M622.4 186v40M630.4 186v40M631.8 186v40M635.0 186v40M638.5 186v40M639.5 186v40M641.6 186v40M646.9 186v40M648.3 186v40M650.0 186v40M652.8 186v40M654.9 186v40M667.2 186v40M668.9 186v40M677.3 186v40M679.4 186v40M686.8 186v40M691.3 186v40M696.6 186v40M703.2 186v40M704.2 186v40M708.8 186v40M715.4 186v40M716.5 186v40M717.5 186v40M719.3 186v40M725.9 186v40M749.0 186v40M750.1 186v40M751.1 186v40M752.2 186v40M753.6 186v40M760.2 186v40M761.3 186v40M768.3 186v40M775.6 186v40M788.2 186v40M789.2 186v40M792.0 186v40M793.8 186v40M796.2 186v40M797.6 186v40M807.1 186v40M808.5 186v40M812.0 186v40M813.7 186v40M815.1 186v40M821.8 186v40M823.2 186v40M825.3 186v40M833.0 186v40M837.9 186v40M838.9 186v40M843.5 186v40M844.9 186v40\" stroke=\"#7a2412\" stroke-width=\"1.1\"/><text x=\"96.0\" y=\"254\" font-size=\"11\" fill=\"#6f6a60\" text-anchor=\"middle\">0:00</text><text x=\"183.4\" y=\"254\" font-size=\"11\" fill=\"#6f6a60\" text-anchor=\"middle\">0:10</text><text x=\"270.9\" y=\"254\" font-size=\"11\" fill=\"#6f6a60\" text-anchor=\"middle\">0:20</text><text x=\"358.3\" y=\"254\" font-size=\"11\" fill=\"#6f6a60\" text-anchor=\"middle\">0:30</text><text x=\"445.8\" y=\"254\" font-size=\"11\" fill=\"#6f6a60\" text-anchor=\"middle\">0:40</text><text x=\"533.2\" y=\"254\" font-size=\"11\" fill=\"#6f6a60\" text-anchor=\"middle\">0:50</text><text x=\"620.7\" y=\"254\" font-size=\"11\" fill=\"#6f6a60\" text-anchor=\"middle\">1:00</text><text x=\"708.1\" y=\"254\" font-size=\"11\" fill=\"#6f6a60\" text-anchor=\"middle\">1:10</text><text x=\"795.5\" y=\"254\" font-size=\"11\" fill=\"#6f6a60\" text-anchor=\"middle\">1:20</text></svg>",
+          "caption": "Each row is one panel of the wall. Orange is lit, black is off, and every dark line is a change of picture. Measured from the film by comparing neighbouring frames inside each panel, so soft changes may be missed. From 0:38 to 1:23 the panels change about 325 times, at 214 separate moments; at 134 of those moments only one of the four changes.",
+          "text": [
+            "0:00–0:14: all four panels carry one picture and cut together (2 hard cuts).",
+            "0:14–0:38: one panel is lit at a time; the other three are off. Speakers hop between panels.",
+            "0:38–1:12: two, three or four panels lit, each changing picture on its own schedule.",
+            "0:38–1:23 totals: top left 74 changes, top right 88, bottom left 80, bottom right 83. 214 separate moments, 134 of them in a single panel, only 7 in all four.",
+            "1:12–1:26: the camera pulls back while the panels keep changing."
+          ]
+        },
+        "moments": [
+          {
+            "t": 14,
+            "text": "The wall empties."
+          },
+          {
+            "t": 38,
+            "text": "Two dunes, one ridge."
+          },
+          {
+            "t": 42,
+            "text": "A runner two screens tall."
+          },
+          {
+            "t": 48,
+            "text": "One eye as a rest."
+          },
+          {
+            "t": 66,
+            "text": "Full wall, for a few frames."
+          },
+          {
+            "t": 83,
+            "text": "Full wall again, now held."
+          }
+        ]
+      },
+      {
+        "id": "sound",
+        "title": "The song is 'A New Error' by Moderat",
+        "paragraphs": [
+          "The track is 'A New Error', from Moderat's self-titled 2009 album on BPitch Control. Audio fingerprinting matched it in 12 of 13 windows across the film; the thirteenth was the opening, before any music. For a film about a machine saying no, the title is a good joke that nobody points out.",
+          "The song is re-edited to fit. The fingerprint positions suggest the film starts at the top of the track as the wall goes dark, skips ahead about eleven seconds inside the quiet section, then makes several larger jumps under the montage, from under a minute in to nearly five minutes in. From about 1:20 it runs without a break, from roughly 5:06 to the fade. The repeating synth pattern hides the joins. Because it repeats, the exact cut points are estimates.",
+          "The mix changes job at the drop. For the first 23 seconds of music the voices sit 9 to 11 dB on top of it. At 0:38, in a gap with no one speaking, the music rises by about 20 dB, and after that it is slightly louder than the voices. From that point you follow the script by reading it, which is why the captions matter.",
+          "The first 14 seconds have no music at all. HAL's lines are heard against near silence, so the song arriving is an event."
+        ],
+        "moments": [
+          {
+            "t": 8,
+            "text": "No music yet."
+          },
+          {
+            "t": 14,
+            "text": "First notes, first dark screen."
+          },
+          {
+            "t": 38,
+            "text": "The drop, between two lines."
+          },
+          {
+            "t": 84,
+            "text": "Speech is over; the song takes it."
+          },
+          {
+            "t": 97,
+            "text": "The surge comes in the fade."
+          }
+        ]
+      },
+      {
+        "id": "voices",
+        "title": "One script made from many mouths",
+        "paragraphs": [
+          "Nobody speaks for the company. The script is assembled from clips of other people, cut so that each one answers the last. 'Who are the trusted authorities?' asks the top-right panel. 'It's people who think that we should keep the AI systems under lock and key,' says the bottom right, from a different interview. The physical move from corner to corner is what makes separate recordings feel like one conversation.",
+          "The order builds an argument: refusal, fear, a question (aligned to whom?), a direct statement of the worry, then the case for open source, then ownership, then an ending addressed to everybody. 'People made AI. People will be impacted by AI. And people should have a say in AI.' Three short sentences starting with the same word close the speech, and the slogan puts the same idea as an instruction.",
+          "No speaker is named on screen. That keeps the film moving and makes the voices sound like a chorus. It also means a viewer who doesn't recognize them gets no context for who is talking, or for whether they are endorsing the company; these notes leave them unnamed for the same reason."
+        ],
+        "moments": [
+          {
+            "t": 19,
+            "text": "A question, top right."
+          },
+          {
+            "t": 24,
+            "text": "Its answer, bottom right."
+          },
+          {
+            "t": 28,
+            "text": "'To whom?', down the lens."
+          },
+          {
+            "t": 37,
+            "text": "Air quotes, on cards."
+          },
+          {
+            "t": 77,
+            "text": "'People made AI.'"
+          }
+        ]
+      },
+      {
+        "id": "attention",
+        "title": "Captions that hold your eye still",
+        "paragraphs": [
+          "One caption style runs from the first line to the last: small white capitals on a black tag. In the opening it holds phrases. From 0:16 it holds a word or two at a time, timed to the voice, inside whichever panel is speaking.",
+          "At the drop it moves to the exact point where the four screens meet, and never leaves. This is the most useful decision in the film. With four pictures changing around it, the center is the one place that stays put, so you keep reading there and take in the pictures at the edges of your sight. The black tag is the same color as the gaps between the screens, so it looks like part of the wall.",
+          "Short gaps with no caption, at 0:38, 0:53, 1:07 and 1:10, are where the richest pictures go."
+        ],
+        "moments": [
+          {
+            "t": 1,
+            "text": "A full phrase."
+          },
+          {
+            "t": 16,
+            "text": "One word at a time."
+          },
+          {
+            "t": 40,
+            "text": "Moved to the crossing."
+          },
+          {
+            "t": 54,
+            "text": "No words, four skies."
+          }
+        ]
+      },
+      {
+        "id": "world",
+        "title": "A wall made from borrowed pictures",
+        "paragraphs": [
+          "The footage comes from everywhere: feature film, podcasts, a video call, satellite images, microscopes, robotics labs, launch cameras, simulations. It holds together because it is all shown on the same object. Every clip gets the same screen texture, soft glow and dark bezel, and the talking heads gain small 'REC', 'PLAY' and battery marks, so even a webcam looks like it belongs.",
+          "The pictures are chosen to rhyme across scale. Desert beside circuitry, a brain filled with chips, a city from orbit beside coral. The montage keeps pairing something grown with something made, which is the film's subject without a line of narration.",
+          "The opening is a borrowed scene with one phrase replaced. 'Open the model weights, HAL' needs no setup, because the audience already knows who is right in that conversation. It casts closed AI as HAL in under three seconds."
+        ],
+        "moments": [
+          {
+            "t": 0,
+            "text": "A scene everyone knows."
+          },
+          {
+            "t": 24,
+            "text": "A 'PLAY' mark on an interview."
+          },
+          {
+            "t": 39,
+            "text": "Rock beside silicon."
+          },
+          {
+            "t": 59,
+            "text": "City plan and coral."
+          },
+          {
+            "t": 73,
+            "text": "Robot and depth map."
+          }
+        ]
+      },
+      {
+        "id": "story",
+        "title": "The ending was there all along",
+        "paragraphs": [
+          "The pull-back starts at about 1:12, eleven seconds before the last word, and is too slow to notice at first. Then the edges of other screens appear, and the thing you took for the frame turns out to be the center of a wall. Among the new screens are pictures from earlier in the film: HAL's eye, the silhouette against the light, the person on the fence.",
+          "The slogan is built by subtraction. Screens stop showing footage and either go dark or take a piece of a letter, so 'OWN YOUR INTELLIGENCE' appears in fragments and you finish it yourself. Then the wall powers down, and the company's address and mark follow in tiny type on black, for about eight seconds.",
+          "The scale is the point. The film goes from one voice on one screen, to four, to a wall in which no single screen holds the message. The form makes the argument the script makes."
+        ],
+        "moments": [
+          {
+            "t": 72,
+            "text": "Already moving back."
+          },
+          {
+            "t": 86,
+            "text": "HAL returns, at the edge."
+          },
+          {
+            "t": 90,
+            "text": "Half letters, half footage."
+          },
+          {
+            "t": 95,
+            "text": "The line complete."
+          },
+          {
+            "t": 98,
+            "text": "The address, tiny."
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "name": "Cut one panel at a time",
+        "text": "In a split screen, stagger the cuts so most of them change a single panel. You can run a very fast montage and still leave the viewer something still to look at.",
+        "t": 39
+      },
+      {
+        "name": "Pin captions to the crossing point",
+        "text": "Put the running words at the exact center of the grid, on a tag the color of the gaps. The eye parks there while everything around it moves.",
+        "t": 40
+      },
+      {
+        "name": "Give each voice a corner",
+        "text": "Place each borrowed clip in a different panel and black out the rest. Moving across the frame turns unrelated interviews into question and answer.",
+        "t": 24
+      },
+      {
+        "name": "Change one phrase in a scene everyone knows",
+        "text": "Take dialogue the audience can finish and swap in your subject. The original supplies the roles and the stakes for free.",
+        "t": 1
+      },
+      {
+        "name": "Save the full layout for the drop",
+        "text": "Hold back most of the frame through the quiet part of the song, then light it all when the music opens. The same grid feels new.",
+        "t": 38
+      },
+      {
+        "name": "Reveal the frame was a detail",
+        "text": "Begin a pull-back while people are still talking, slowly enough to go unseen, and let the layout they learned turn out to be part of a larger one that carries the title.",
+        "t": 86
+      },
+      {
+        "name": "Burst, then a held fall",
+        "text": "Follow a handful of three-frame flashes with a single slow image and no words. The contrast makes both stronger.",
+        "t": 66
+      }
+    ],
+    "absent": "The film does not show the product, explain what the company's stack does, name its investors or state the $130 million; the post does that. It is not a model for explaining a tool. Nor is it one to copy literally: it leans on a well-known feature film, a commercial recording and clips of recognizable people, all of which need permission."
+  }
+}

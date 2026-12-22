@@ -20,7 +20,7 @@ import motion_sequences
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 VIDEOS = json.loads((REPO / "gallery/videos.json").read_text())["videos"]
-NUMBERS = [*range(1, 14), 16, 17, 28, *range(29, 36), *range(41, 80)]
+NUMBERS = [*range(1, 14), 16, 17, 28, *range(29, 36), *range(41, 81)]
 # Seconds between library frames. Short clips are sampled more densely than one per second.
 FRAME_STEP = {47: 0.25}
 CURATED_FRAMES = {
@@ -968,7 +968,8 @@ def write_pages(items):
                 motion_sequences.markdown(number, name, item, seqs, data, key_frames))
         notes = SHOT_NOTES.get(number, {})
         tab_label, note_intro = FRAME_COPY.get(number, DEFAULT_FRAME_COPY)
-        grid_class = "frame-grid is-square" if item["width"] == item["height"] else "frame-grid"
+        grid_class = ("frame-grid is-square" if item["width"] == item["height"]
+                      else "frame-grid is-classic" if item["width"] * 3 == item["height"] * 4 else "frame-grid")
         frame_intro = (f'{note_intro} Open a frame at full size or play from its timestamp.'
                        if notes else
                        'Handpicked compositions from the film. Open a frame at full size or play from its timestamp.'

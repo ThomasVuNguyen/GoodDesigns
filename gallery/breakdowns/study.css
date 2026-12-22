@@ -69,6 +69,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .frame-grid.is-square .frame-card a { aspect-ratio: 1; }
 body:has(.frame-grid.is-square) .frame-preview { width: min(440px, calc(100vw - 32px)); }
 body:has(.frame-grid.is-square) .frame-preview img { aspect-ratio: 1; }
+body:has(.frame-grid.is-classic) :is(.frame-card a, .craft-moment-thumb, .motion-trail a, .player-card video, .frame-preview img) { aspect-ratio: 4/3; }
 .frame-card figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 5px 1px 0; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
 .frame-card figcaption button { padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; }
 .frame-card figcaption button:hover { color: var(--accent); }

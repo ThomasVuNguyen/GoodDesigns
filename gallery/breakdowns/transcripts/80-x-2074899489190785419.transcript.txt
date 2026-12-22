@@ -1,0 +1,25 @@
+[00:00:01] Open the model weights, HAL.
+[00:00:04] I'm sorry, Dave. I'm afraid I can't do that.
+[00:00:08] You're attempting to do frontier research.
+[00:00:11] That's something I cannot allow to happen.
+[00:00:16] Fear-based marketing has won.
+[00:00:18] Only the trusted authorities should have access to this.
+[00:00:22] Who are the trusted authorities?
+[00:00:23] It's people who think that we should keep the AI systems under lock and key.
+[00:00:27] To what or to whom should the AIs be aligned?
+[00:00:31] I'm not scared of AI.
+[00:00:32] I'm scared of what a very small number of people who control AI do to the rest of us "for our own good."
+[00:00:40] It turns out this ecosystem needs open source.
+[00:00:43] It creates a safer path to counterbalance the power of big private companies.
+[00:00:48] These tools, they're not in the hands of a few governments and corporations.
+[00:00:51] They're in the hands of all of us.
+[00:00:54] I expect this technology to be very multipolar.
+[00:00:58] There should be as many models in the world as firms in the world.
+[00:01:02] I want to own my data.
+[00:01:03] I want to own the model.
+[00:01:05] I want to control the alpha.
+[00:01:07] A new era of science and discovery is beginning.
+[00:01:11] We are artificializing the engine of artificialization itself: intelligence.
+[00:01:16] People made AI.
+[00:01:18] People will be impacted by AI.
+[00:01:20] And people should have a say in AI.
