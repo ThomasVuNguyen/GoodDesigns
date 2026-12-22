@@ -1,0 +1,31 @@
+<svg width="162" height="162" viewBox="0 0 162 162" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_14990_8922)">
+<rect width="162" height="162" fill="#FBD679"/>
+<rect width="36" height="54" transform="matrix(-1 0 0 1 108 36)" fill="#B75002"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 54 54)" fill="#242433"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 54 36)" fill="#242433"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 90 90)" fill="#B75002"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 72 54)" fill="#B75002"/>
+<rect width="90" height="54" transform="matrix(-1 0 0 1 126 108)" fill="#0082E6"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 90 18)" fill="#242433"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 72 18)" fill="#242433"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 108 18)" fill="#242433"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 72 36)" fill="#242433"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 72 36)" fill="#242433"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 72 72)" fill="#242433"/>
+<rect width="18" height="54" transform="matrix(-1 0 0 1 36 108)" fill="#0082E6"/>
+<rect width="18" height="36" transform="matrix(-1 0 0 1 18 126)" fill="#0082E6"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 162 144)" fill="#0082E6"/>
+<rect width="18" height="36" transform="matrix(-1 0 0 1 144 126)" fill="#0082E6"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 108 108)" fill="#DCDCE8"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 72 108)" fill="#DCDCE8"/>
+<rect x="54" y="126" width="54" height="162" fill="#DCDCE8"/>
+<rect width="18" height="18" transform="matrix(-1 0 0 1 90 108)" fill="#FA500F"/>
+<rect width="18" height="36" transform="matrix(-1 0 0 1 90 126)" fill="#FF8204"/>
+</g>
+<defs>
+<clipPath id="clip0_14990_8922">
+<rect width="162" height="162" fill="white"/>
+</clipPath>
+</defs>
+</svg>

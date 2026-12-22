@@ -2,8 +2,9 @@
   const $ = (id) => document.getElementById(id);
   // The gallery shows one tab at a time.
   const tabs = $('tabs');
-  const tabHash = { sites: '#/', videos: '#/videos', shorts: '#/shorts', posts: '#/posts', emails: '#/emails', insta: '#/insta', research: '#/research', cards: '#/cards', motion: '#/motion' };
+  const tabHash = { sites: '#/', videos: '#/videos', shorts: '#/shorts', posts: '#/posts', emails: '#/emails', insta: '#/insta', research: '#/research', cards: '#/cards', motion: '#/motion', 'icon-packs': '#/icon-packs' };
   const tabOf = (hash) => (
+    hash === 'icon-packs' || hash.startsWith('icon-packs/') ? 'icon-packs' :
     hash === 'motion' || hash.startsWith('motion/') ? 'motion' :
     hash === 'cards' || hash.startsWith('cards/') ? 'cards' :
     hash === 'research' || hash.startsWith('research/') ? 'research' :
@@ -25,8 +26,8 @@
   // Before the lists load, so a link to videos or posts never shows the sites heading first.
   showTab(tabOf(location.hash.replace(/^#\/?/, '').split('?')[0]));
 
-  const [{ repo, branch, sites }, { videos, categories: videoCategories = [] }, { shorts }, { posts }, { emails }, { insta }, { research }, { cards }, { motion }] = await Promise.all(
-    ['sites.json', 'videos.json', 'shorts.json', 'posts.json', 'emails.json', 'insta.json', 'research.json', 'cards.json', 'motion.json'].map(async (f) => (await fetch(f)).json()),
+  const [{ repo, branch, sites }, { videos, categories: videoCategories = [] }, { shorts }, { posts }, { emails }, { insta }, { research }, { cards }, { motion }, { packs }] = await Promise.all(
+    ['sites.json', 'videos.json', 'shorts.json', 'posts.json', 'emails.json', 'insta.json', 'research.json', 'cards.json', 'motion.json', 'icon-packs.json'].map(async (f) => (await fetch(f)).json()),
   );
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const srcUrl = (s) => `${repo}/tree/${branch}/${s.folder}`;
@@ -57,6 +58,7 @@
   $('n-research').textContent = research.length;
   $('n-cards').textContent = cards.length;
   $('n-motion').textContent = motion.length;
+  $('n-icon-packs').textContent = packs.length;
 
   $('grid').innerHTML = sites.map((s) => `
     <li class="card">
@@ -196,6 +198,92 @@
         <img src="thumbs/motion/${esc(m.slug)}.jpg" alt="" loading="lazy" width="${m.width}" height="${m.height}">
       </a>
     </li>`).join('') || '<li class="empty">No motion yet.</li>';
+
+  // Icon pack cards lay a handful of the pack's icons out on a plain ground.
+  const packUrl = (p, file) => `icon-packs/${p.slug}/${file}`;
+  const packCount = (p) => p.groups.reduce((n, g) => n + g.files.length, 0);
+  $('icon-pack-grid').innerHTML = packs.map((p) => `
+    <li class="card card--pack">
+      <a class="thumb pack-thumb" href="#/icon-packs/${esc(p.slug)}" aria-label="View the ${esc(p.title)} icon pack">
+        ${p.cover.map((f) => `<img src="${esc(packUrl(p, f))}" alt="" loading="lazy">`).join('')}
+      </a>
+      <div class="meta">
+        <h2><a href="#/icon-packs/${esc(p.slug)}">${esc(p.title)}</a></h2>
+        <a class="src" href="${esc(p.url)}" target="_blank" rel="noopener">Visit ↗</a>
+      </div>
+      <p class="tag">${packCount(p)} icons · ${esc(p.note)}</p>
+    </li>`).join('') || '<li class="empty">No icon packs yet.</li>';
+
+  // The pack reader lists every icon by group. A tile downloads its file; SVGs can also be copied as markup.
+  function renderPack(p) {
+    const tile = (g, f) => {
+      const [, name, ext] = f.match(/^(.*)\.(\w+)$/);
+      const label = name.replace(/-/g, ' ');
+      const src = esc(packUrl(p, `${g.slug}/${f}`));
+      return `
+        <li class="icon-tile" data-name="${esc(label)}">
+          <a class="icon-art" href="${src}" download="${esc(`${p.slug}-${f}`)}" title="Download ${esc(f)}"><img src="${src}" alt="" loading="lazy"><span class="icon-name">${esc(label)}</span></a>
+          ${ext === 'svg' ? `<button class="icon-copy" type="button" data-src="${src}" aria-label="Copy ${esc(label)} as SVG">Copy</button>` : `<span class="icon-ext">${esc(ext.toUpperCase())}</span>`}
+        </li>`;
+    };
+    return `
+      <header class="pack-head">
+        <h1>${esc(p.title)}</h1>
+        <p>${esc(p.note)}</p>
+        <div class="pack-tools">
+          <input class="pack-search" type="search" placeholder="Search ${packCount(p)} icons" aria-label="Search icons" autocomplete="off" spellcheck="false">
+          <a class="pack-download" href="${esc(packUrl(p, p.archive))}" download>Download all</a>
+        </div>
+      </header>
+      ${p.groups.map((g) => `
+        <section class="pack-group" aria-labelledby="pack-${esc(g.slug)}">
+          <h2 id="pack-${esc(g.slug)}">${esc(g.name)} <span>${g.files.length}</span></h2>
+          <ul class="icon-grid icon-grid--${esc(g.slug)}">${g.files.map((f) => tile(g, f)).join('')}</ul>
+        </section>`).join('')}
+      <p class="pack-empty" role="status" hidden></p>`;
+  }
+
+  function initPack() {
+    const search = postView.querySelector('.pack-search');
+    const empty = postView.querySelector('.pack-empty');
+    const groups = [...postView.querySelectorAll('.pack-group')];
+    search.addEventListener('input', () => {
+      const words = search.value.toLowerCase().split(/[\s-]+/).filter(Boolean);
+      let total = 0;
+      for (const group of groups) {
+        let shown = 0;
+        for (const tile of group.querySelectorAll('.icon-tile')) {
+          tile.hidden = !words.every((w) => tile.dataset.name.includes(w));
+          if (!tile.hidden) shown++;
+        }
+        group.hidden = !shown;
+        group.querySelector('h2 span').textContent = shown;
+        total += shown;
+      }
+      empty.hidden = total > 0;
+      empty.textContent = total ? '' : `No icons match “${search.value.trim()}”.`;
+    });
+    // Escape clears a search first; pressed again, it leaves the pack.
+    search.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !search.value) return;
+      e.preventDefault();
+      e.stopPropagation();
+      search.value = '';
+      search.dispatchEvent(new Event('input'));
+    });
+    postView.querySelectorAll('.icon-copy').forEach((b) => b.addEventListener('click', async () => {
+      let done = 'Copied';
+      try {
+        const res = await fetch(b.dataset.src);
+        if (!res.ok) throw new Error(res.status);
+        await navigator.clipboard.writeText(await res.text());
+      } catch (err) { done = 'Failed'; }
+      b.textContent = done;
+      b.classList.add('is-done');
+      clearTimeout(b.timer);
+      b.timer = setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('is-done'); }, 1400);
+    }));
+  }
 
   // The card reader shows each face at full size, side by side, with the reason it's here beneath.
   function renderCard(c) {
@@ -375,6 +463,7 @@
     ...insta.map((p) => ({ hash: `insta/${p.slug}`, kind: 'insta', item: p })),
     ...cards.map((c) => ({ hash: `cards/${c.slug}`, kind: 'card', item: c })),
     ...motion.map((m) => ({ hash: `motion/${m.slug}`, kind: 'motion', item: m })),
+    ...packs.map((p) => ({ hash: `icon-packs/${p.slug}`, kind: 'pack', item: p })),
   ];
   let current = -1;
   const scrolls = {}; // where each tab was left, restored when it comes back
@@ -477,9 +566,12 @@
     $('gallery').hidden = open;
     $('viewer').hidden = !open;
     document.body.style.overflow = open ? 'hidden' : '';
-    showTab(open ? (items[i].kind === 'motion' ? 'motion' : items[i].kind === 'card' ? 'cards' : items[i].kind === 'post' ? 'posts' : items[i].kind === 'email' ? 'emails' : items[i].kind === 'insta' ? 'insta' : items[i].kind === 'video' ? 'videos' : items[i].kind === 'short' ? 'shorts' : 'sites') : tabOf(hash));
+    showTab(open ? (items[i].kind === 'pack' ? 'icon-packs' : items[i].kind === 'motion' ? 'motion' : items[i].kind === 'card' ? 'cards' : items[i].kind === 'post' ? 'posts' : items[i].kind === 'email' ? 'emails' : items[i].kind === 'insta' ? 'insta' : items[i].kind === 'video' ? 'videos' : items[i].kind === 'short' ? 'shorts' : 'sites') : tabOf(hash));
     if (!open) {
-      document.title = tab === 'motion' ? 'Good Motion · GoodDesigns' : tab === 'cards' ? 'Good Cards · GoodDesigns' : tab === 'research' ? 'Good Research · GoodDesigns' : tab === 'insta' ? 'Good Insta · GoodDesigns' : tab === 'posts' ? 'Posts · GoodDesigns' : tab === 'emails' ? 'Good Emails · GoodDesigns' : tab === 'shorts' ? 'Good Shorts · GoodDesigns' : tab === 'videos' ? `${videoCategory ? `${categoryOf(videoCategory).name} · ` : ''}Videos · GoodDesigns` : 'GoodDesigns';
+      // On a narrow screen the switch scrolls sideways; bring the current tab into it.
+      const on = tabs.querySelector('[aria-current]');
+      tabs.scrollLeft = on.offsetLeft - (tabs.clientWidth - on.offsetWidth) / 2;
+      document.title = tab === 'icon-packs' ? 'Good Icon packs · GoodDesigns' : tab === 'motion' ? 'Good Motion · GoodDesigns' : tab === 'cards' ? 'Good Cards · GoodDesigns' : tab === 'research' ? 'Good Research · GoodDesigns' : tab === 'insta' ? 'Good Insta · GoodDesigns' : tab === 'posts' ? 'Posts · GoodDesigns' : tab === 'emails' ? 'Good Emails · GoodDesigns' : tab === 'shorts' ? 'Good Shorts · GoodDesigns' : tab === 'videos' ? `${videoCategory ? `${categoryOf(videoCategory).name} · ` : ''}Videos · GoodDesigns` : 'GoodDesigns';
       frame.removeAttribute('src');
       postView.hidden = true;
       postView.innerHTML = '';
@@ -490,13 +582,13 @@
       return;
     }
     const { kind, item } = items[i];
-    const name = kind === 'site' ? item.name : kind === 'email' ? item.subject : kind === 'motion' ? `Motion reference by @${item.author}` : item.title;
+    const name = kind === 'site' ? item.name : kind === 'email' ? item.subject : kind === 'motion' ? `Motion reference by @${item.author}` : kind === 'pack' ? `${item.title} icon pack` : item.title;
     $('back').href = tabHash[tab];
-    $('viewer').dataset.kind = kind === 'site' ? 'site' : kind === 'motion' ? 'motion' : kind === 'card' ? 'card' : kind === 'post' ? 'post' : kind === 'email' ? 'email' : kind === 'insta' ? 'insta' : kind === 'short' ? 'short' : item.platform;
+    $('viewer').dataset.kind = kind === 'site' ? 'site' : kind === 'pack' ? 'pack' : kind === 'motion' ? 'motion' : kind === 'card' ? 'card' : kind === 'post' ? 'post' : kind === 'email' ? 'email' : kind === 'insta' ? 'insta' : kind === 'short' ? 'short' : item.platform;
     document.title = `${name} · GoodDesigns`;
     $('back').setAttribute('aria-label', `Back to GoodDesigns from ${name}`);
     const out = kind === 'site' ? srcUrl(item) : kind === 'card' ? item.faces[0].src : kind === 'email' ? item.link.url : item.url;
-    const label = kind === 'site' ? 'View source' : kind === 'motion' ? 'Open on X' : kind === 'card' ? 'Open image' : kind === 'email' ? item.link.label : `Open on ${PLATFORM[item.platform] || 'platform'}`;
+    const label = kind === 'site' ? 'View source' : kind === 'pack' ? 'Visit site' : kind === 'motion' ? 'Open on X' : kind === 'card' ? 'Open image' : kind === 'email' ? item.link.label : `Open on ${PLATFORM[item.platform] || 'platform'}`;
     $('v-src').href = out;
     $('v-src-label').textContent = label;
     $('v-src-icon').setAttribute('d', kind === 'site' ? 'M7 6 3 10l4 4M13 6l4 4-4 4' : 'M8.5 4.5H4.5v11h11v-4M11.5 3.5h5v5M16.5 3.5l-7.5 7.5');
@@ -516,11 +608,12 @@
       instaView.innerHTML = renderInsta(item);
       $('viewer').scrollTop = 0;
       initInsta();
-    } else if (kind === 'post' || kind === 'email' || kind === 'card' || kind === 'motion') {
+    } else if (kind === 'post' || kind === 'email' || kind === 'card' || kind === 'motion' || kind === 'pack') {
       frame.hidden = true;
       frame.removeAttribute('src');
       postView.hidden = false;
-      postView.innerHTML = kind === 'motion' ? `<img class="motion-full" src="motion/${esc(item.slug)}.jpg" alt="" width="${item.width}" height="${item.height}">` : kind === 'card' ? renderCard(item) : kind === 'email' ? renderEmail(item) : renderPost(item);
+      postView.innerHTML = kind === 'pack' ? renderPack(item) : kind === 'motion' ? `<img class="motion-full" src="motion/${esc(item.slug)}.jpg" alt="" width="${item.width}" height="${item.height}">` : kind === 'card' ? renderCard(item) : kind === 'email' ? renderEmail(item) : renderPost(item);
+      if (kind === 'pack') initPack();
       $('viewer').scrollTop = 0;
     } else {
       postView.hidden = true;

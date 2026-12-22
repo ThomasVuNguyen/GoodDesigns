@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none">
+<rect x="9" y="1" width="4" height="4" fill="currentColor"/>
+<rect x="9" y="9" width="4" height="4" fill="currentColor"/>
+<rect x="9" y="5" width="4" height="4" fill="currentColor"/>
+<rect x="1" y="21" width="4" height="4" fill="currentColor"/>
+<rect width="4" height="4" transform="matrix(-1 0 0 1 29 21)" fill="currentColor"/>
+<rect x="5" y="13" width="4" height="4" fill="currentColor"/>
+<rect width="4" height="4" transform="matrix(-1 0 0 1 25 13)" fill="currentColor"/>
+<rect x="1" y="17" width="4" height="4" fill="currentColor"/>
+<rect width="4" height="4" transform="matrix(-1 0 0 1 29 17)" fill="currentColor"/>
+<rect x="5" y="25" width="4" height="4" fill="currentColor"/>
+<rect x="9" y="25" width="4" height="4" fill="currentColor"/>
+<rect x="13" y="25" width="4" height="4" fill="currentColor"/>
+<rect x="17" y="25" width="4" height="4" fill="currentColor"/>
+<rect x="21" y="25" width="4" height="4" fill="currentColor"/>
+<rect x="5" y="1" width="4" height="4" fill="currentColor"/>
+<rect x="21" y="1" width="4" height="4" fill="currentColor"/>
+<rect x="17" y="1" width="4" height="4" fill="currentColor"/>
+<rect x="17" y="9" width="4" height="4" fill="currentColor"/>
+<rect x="17" y="5" width="4" height="4" fill="currentColor"/>
+</svg>
