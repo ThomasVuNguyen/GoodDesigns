@@ -1,0 +1,1 @@
+import{r as u}from"./chunk-EPOLDU6W-B_JI7OVP.js";const t=new Set,n=new Set;function a(e){n.add(e);for(const r of t)r();return function(){n.delete(e);for(const s of t)s()}}function o(e){return t.add(e),function(){t.delete(e)}}function i(){return n.size>0}function c(){return!1}function l(){return u.useSyncExternalStore(o,i,c)}export{a as r,l as u};
