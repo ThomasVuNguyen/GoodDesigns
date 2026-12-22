@@ -45,7 +45,7 @@ await cp(path.join(root, 'gallery'), out, { recursive: true });
 {
   const indexPath = path.join(out, 'index.html');
   let index = await readFile(indexPath, 'utf8');
-  for (const file of ['app.css', 'app.js']) {
+  for (const file of ['app.css', 'app.js', 'theme.js']) {
     const hash = createHash('sha256').update(await readFile(path.join(out, file))).digest('hex').slice(0, 10);
     index = index.replace(`"${file}"`, `"${file}?v=${hash}"`);
   }

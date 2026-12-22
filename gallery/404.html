@@ -7,10 +7,13 @@
   <meta name="robots" content="noindex">
   <!-- Firebase Hosting serves this for any missing path. Inside a site (/sites/<slug>/...) it is a page the clone does
        not include: it offers Back and the same page on the original site. -->
+  <script src="/theme.js"></script>
   <style>
     :root { --bg: #f2efe8; --ink: #151412; --muted: #6f6a60; --line: #d9d4c8; --card: #faf8f3; --accent: #e4572e;
       --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    :root[data-theme="dark"] { color-scheme: dark; --bg: #161412; --ink: #ece7dc; --muted: #a19a8d; --line: #35302a; --card: #1f1c19; --accent: #f0693f; }
+    [data-theme="dark"] :is(a, button) { border-color: rgba(236, 231, 220, 0.14); }
     * { box-sizing: border-box; }
     html, body { height: 100%; margin: 0; }
     body { display: grid; place-items: center; padding: 24px 16px; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }

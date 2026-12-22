@@ -6,6 +6,7 @@
   <title>GoodDesigns</title>
   <meta name="description" content="A personal gallery of high-fidelity website recreations worth studying.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23151412'/><path d='M9 22 16 8l7 14' fill='none' stroke='%23f2efe8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="app.css">
   <script src="https://rybbit.beenex.org/api/script.js?siteId=c0f0d113f98d" defer></script>
 </head>
@@ -13,6 +14,10 @@
   <main id="gallery" class="gallery">
     <header class="masthead">
       <h1>Good<span>Designs</span></h1>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch between light and dark">
+        <svg class="moon" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M16.5 11.8A7 7 0 0 1 8.2 3.5a7 7 0 1 0 8.3 8.3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <svg class="sun" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 1.8v1.8M10 16.4v1.8M1.8 10h1.8M16.4 10h1.8M4.2 4.2l1.3 1.3M14.5 14.5l1.3 1.3M4.2 15.8l1.3-1.3M14.5 5.5l1.3-1.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
       <p>Recreations of sites worth studying, videos and shorts worth watching, posts worth reading, emails worth opening, grams worth a double tap, research worth exploring, cards worth keeping, stills worth setting in motion, and icons worth collecting. Open one to explore it, or jump to its source.</p>
     </header>
     <nav id="tabs" class="tabs" aria-label="Sections">

@@ -67,6 +67,10 @@ def publish_page(item):
     name = f"{item['number']:02d}-{item['slug']}"
     page = (STUDY / f"{name}.html").read_text()
     page = page.replace('href="index.html#videos"', 'href="../index.html#videos"')
+    # dark.css and theme.js live only in gallery/, so the link is added here.
+    if "dark.css" not in page:
+        page = page.replace('<link rel="stylesheet" href="study.css">',
+                            '<script src="../theme.js"></script><link rel="stylesheet" href="study.css"><link rel="stylesheet" href="dark.css">')
     page = re.sub(r'(frames/[^"<>]+)\.jpg', r'\1.webp', page)
     (DEST / f"{name}.html").write_text(page)
     for notes in ("motion.md", "craft.md"):
