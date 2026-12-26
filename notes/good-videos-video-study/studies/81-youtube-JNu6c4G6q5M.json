@@ -1,0 +1,637 @@
+{
+  "note": "a16z's 65-second film about its New Media team, which makes launch films and podcasts for the companies it backs. Two voices from an a16z panel set up the problem in tiny serif captions: old media had restricted channels, and people still look there for prestige. On 'the world has changed' the captions become huge condensed capitals on white, the drums come in, and 24 company logos pass at one per beat, in two sets of twelve with a four-beat burst of 'WORK IS NEVER OVER' between them. Then the sound drops out almost completely for half a second, three numbers count up, and one client tells one story about a shoot four weeks away. The film moves between newspapers, a 1980s computer and an LED stage, but it keeps coming back to the same place: a glowing screen with scan lines. The breakdown charts the logo run against the beat, traces the voiceover to two longer talks, and samples 14 moves as flip books.",
+  "transcript_kind": "Local speech recognition, checked against the on-screen captions and YouTube auto captions",
+  "shot_notes": {
+    "0": "Warm stage light, a blue curtain and a one-line caption in small white serif: 'Old media'. A third of a second of logo and blue light has already flashed past before this shot.",
+    "2": "'very restricted' builds a word at a time in the same spot. The quiet type belongs to the old world the speaker is describing.",
+    "3": "Newspapers, a radio and a television set as cutouts on pale grey. 'Restricted channels' becomes a pile of objects.",
+    "4": "The pile slides together and the camera pushes into one front page, 'Netscape, Microsoft duel', until only its photograph is left on black.",
+    "5": "An old desktop computer in the dark. The screen reads 'ANDREESSEN HOROWITZ', already losing letters from the middle.",
+    "6": "The letters have closed up to 'A16Z', on the words 'the brands were the companies'. The firm's nickname is explained without a line about it.",
+    "7": "Same computer, same framing, new decade. The light turns from tungsten to blue and the serif name becomes the current logo.",
+    "10": "Fifteen screens of vintage news presenters, on 'where the respectability…'. The wall curves around the camera like a control room.",
+    "13": "'I don't believe that anymore.' The film has just come back to a person after nine seconds of objects and screens, in time for the change of mind.",
+    "14": "The dark control room floods with blue-white light. The screens that carried newsreaders now carry the logo.",
+    "15": "'NEVER' on the middle screen, part of 'WORK IS NEVER OVER'. The voice is still saying something else in the caption below.",
+    "16": "The camera is now inside the screen: 'OVER' fills it, with scan lines and a glow at the edges.",
+    "17": "White, silence in the bass, black condensed capitals: 'HAS CHANGED.' The spoken caption has become the headline.",
+    "18": "'NEW MEDIA', one beat before the drums and the first logo.",
+    "19": "ElevenLabs over a tunnel at speed. Every company gets the same treatment: one moving picture, one white logo in the center.",
+    "20": "Kalshi over vintage basketball footage. The picture sets a mood; it does not explain the product.",
+    "21": "EliseAI over an interview set-up. The logo sits on the face, so you read the name first.",
+    "22": "Wabi over a painted landscape, with a text field typing behind the logo. A light frame after several dark ones.",
+    "23": "Lassie over a form being stamped 'PAID', the most literal picture in the run.",
+    "24": "QuiverAI drawn as its own selected object, with handles and a cursor. The logo is the picture.",
+    "25": "Sola over night traffic, the twelfth logo and the end of the first set.",
+    "26": "The ident between the two sets: 'WORK' stretched to nearly the full height of the screen.",
+    "27": "The logo again, inside a turning blue shape. For four beats the film is about the firm instead of its clients.",
+    "28": "Rillet opens the second set as a button on white, with a pixel cursor on its way to it.",
+    "30": "Unlimited Industries in grainy black and white: a figure mid-swing.",
+    "31": "Oboe over two people walking down a city street.",
+    "32": "Special over a grinning man in a tan jacket. Old video texture makes very different sources look related.",
+    "33": "Hilbert over a face pushed so close to a screen that it becomes colored lines.",
+    "34": "Endra, the twenty-fourth logo. 'You can't be half and half' starts over it.",
+    "36": "Black, with no music. Half a second here is close to digital silence.",
+    "37": "The count begins over a stage show, on its way to 317M+. 'The whole motion of the old world…' has started again in the dark.",
+    "38": "'317M+ ALL TIME IMPRESSIONS'. The number stays put while the clip under it changes.",
+    "39": "Second number: followers, stopping at 2.1M+. The label arrives from below as the count finishes.",
+    "41": "'2M+ TOTAL HOURS WATCHED' over someone who is already telling the next story.",
+    "42": "A hand reaches toward a rock arch and a sunlit valley, on 'this idea of working with a virtual production'.",
+    "43": "The same hand from behind. The rock is a real prop and the valley is a picture on an LED wall.",
+    "45": "'This is, what, four weeks away?' The calmest stretch in the film: three seconds on one face, with a single move closer.",
+    "47": "The trick shown: a dark studio with one boulder in it, before the LED wall comes on.",
+    "48": "The crew at work, seen from behind the monitor.",
+    "49": "A spaceship cockpit in blue and magenta. The cuts tighten again as the story speeds up.",
+    "50": "'IT'S SUCH A CRAZY…' The white card and condensed capitals return, now for the client's words.",
+    "52": "A tablet held over grass, showing a stone path. Four different grounds pass under the same two hands.",
+    "54": "Back to the speaker for the decision. Space is left on the right.",
+    "55": "'LET'S DO IT.' steps down the empty side, a word at a time with the voice.",
+    "56": "The logo on a dark tube screen, under 'That's one small step for man'.",
+    "58": "'NEW STORIES', slowly shrinking. After a film of half-second shots, a two-second hold feels long.",
+    "61": "'FOR NEW FOUNDERS'. The last line says who the film is for.",
+    "63": "Black logo on white, still, for the last two seconds."
+  },
+  "motion_intro": "Almost everything here lasts less than a second, so the sequences are short and sampled closely, several of them at the film's own 30 frames a second. They cover how type arrives, how one object turns into another, the logo run, and the few places where the film stops.",
+  "motion": [
+    {
+      "id": "cold-flash",
+      "start": 0,
+      "end": 0.5,
+      "fps": 30,
+      "title": "The title, in eleven frames",
+      "tags": [
+        "single-frame flash",
+        "cold open"
+      ],
+      "text": "Before the first shot, the film shows its own ending: a spinning logo, a blue screen, 'NEW MEDIA' for one frame, a white frame, then the logo on black. It is over at 0.37 seconds. The first caption, 'Old media', comes up before the speaker does."
+    },
+    {
+      "id": "paper-stack",
+      "start": 2.6,
+      "end": 5.1,
+      "fps": 12,
+      "title": "A pile of papers becomes one photograph",
+      "tags": [
+        "cutouts",
+        "push in",
+        "match to black"
+      ],
+      "text": "The cutouts spread apart to fill the frame, hold for under a second, then slide back into one stack at about 3.8. The camera pushes into the top page and the paper falls away, leaving the photograph on black. One white frame at 5.0 clears the screen for the computer."
+    },
+    {
+      "id": "name-collapse",
+      "start": 5.1,
+      "end": 7.3,
+      "fps": 8,
+      "title": "Andreessen Horowitz to A16Z",
+      "tags": [
+        "type",
+        "letters removed",
+        "slow push"
+      ],
+      "text": "Letters leave from the middle while the first A and the last Z stay in place, then close up into 'A16Z' at about 6.4. The camera drifts in throughout. The voice says 'the brands were the companies' over it."
+    },
+    {
+      "id": "computer-swap",
+      "start": 7.1,
+      "end": 9.6,
+      "fps": 6,
+      "title": "Same desk, different light",
+      "tags": [
+        "match cut",
+        "relight",
+        "counter-rotation"
+      ],
+      "text": "A match cut at 7.37 keeps the computer where it was and changes everything about its light. Two blue wedges then turn slowly around the logo while the camera keeps pushing at the same pace."
+    },
+    {
+      "id": "control-room",
+      "start": 9.6,
+      "end": 12.0,
+      "fps": 15,
+      "title": "Fifteen screens wake up",
+      "tags": [
+        "power on",
+        "array",
+        "flash"
+      ],
+      "text": "White dots open into lines, the lines into blue noise, and at 10.27 the noise becomes newsreaders. All the screens change together. At about 11.87 the whole room flashes blue for two or three frames on the way out: a preview of the room as it looks at 14.2."
+    },
+    {
+      "id": "into-the-screen",
+      "start": 14.2,
+      "end": 16.6,
+      "fps": 10,
+      "title": "From the room into the screen",
+      "tags": [
+        "push through",
+        "layered text"
+      ],
+      "text": "'WORK', 'IS', 'NEVER' and the logo play on the center screen while the caption carries a different sentence. The camera closes in slowly, then a cut at 16.07 puts it inside the picture for 'OVER'."
+    },
+    {
+      "id": "white-cards",
+      "start": 16.5,
+      "end": 18.95,
+      "fps": 15,
+      "title": "The caption becomes the headline",
+      "tags": [
+        "type",
+        "color reset",
+        "staccato"
+      ],
+      "text": "Blue cuts to white at 16.60. 'BECAUSE', 'THE', 'WORLD' and 'HAS CHANGED.' follow the voice exactly, each centered, with nothing moving except the words. Then come the logo and 'NEW MEDIA', one beat each, and the first picture."
+    },
+    {
+      "id": "stretch",
+      "start": 17.63,
+      "end": 17.87,
+      "fps": 30,
+      "title": "One frame of 'FLOOD THE ZONE'",
+      "tags": [
+        "single-frame flash",
+        "stretch",
+        "source rate"
+      ],
+      "text": "Frame by frame: 'HAS CHANGED.' holds, one frame of 'FLOOD THE ZONE' fills the height, the logo appears pulled wide for one frame, and then it is at rest. The change is too fast to read, but you feel it as a snap. The phrase comes from one of the talks the voiceover was cut from."
+    },
+    {
+      "id": "first-logos",
+      "start": 18.8,
+      "end": 22.4,
+      "fps": 10,
+      "title": "One company per beat",
+      "tags": [
+        "cut on the beat",
+        "fixed center"
+      ],
+      "text": "SpaceX, ElevenLabs, Kalshi, fal, EliseAI, Ideogram. Each picture moves in its own way, but the logo stays in the same place at about the same size, so your eye never has to search."
+    },
+    {
+      "id": "work-ident",
+      "start": 25.7,
+      "end": 28.15,
+      "fps": 15,
+      "title": "The four-beat chorus",
+      "tags": [
+        "type stretch",
+        "ident",
+        "single-frame flash"
+      ],
+      "text": "The logo spins up in the first beat. Then the words come faster than the beat, two in each, stretched to the height of the screen and changing width with every word. 'OVER' starts narrow and snaps wide at about 27.6."
+    },
+    {
+      "id": "cut-to-black",
+      "start": 34.9,
+      "end": 37.6,
+      "fps": 10,
+      "title": "The stop",
+      "tags": [
+        "silence",
+        "black",
+        "restart"
+      ],
+      "text": "The ident starts again at 35.07 as if a third set were coming. Black cuts it off at 35.50. The voice finishes its sentence, there is about half a second of near silence, and it starts the next one in the dark. The picture returns at 37.3 with a white frame and the first number already counting."
+    },
+    {
+      "id": "counters",
+      "start": 37.3,
+      "end": 42.0,
+      "fps": 6,
+      "title": "Three numbers, no pause",
+      "tags": [
+        "count up",
+        "label from below"
+      ],
+      "text": "Each figure counts for roughly half a second, lands, and gets a small label sliding up from below. They run across the cuts, so the clips change under a number that is standing still. The third is over the person who tells the next story."
+    },
+    {
+      "id": "grounds",
+      "start": 52.1,
+      "end": 53.6,
+      "fps": 15,
+      "title": "Four grounds under one tablet",
+      "tags": [
+        "match cut",
+        "fixed foreground"
+      ],
+      "text": "Sand, grass, snow and stone go by in under half a second while the hands and the tablet hold the same position. Black frames fall between two of the pairs. Then the camera tips up off the tablet and flies forward."
+    },
+    {
+      "id": "lets-do-it",
+      "start": 54.6,
+      "end": 58.3,
+      "fps": 10,
+      "title": "Decision to title",
+      "tags": [
+        "type beside speaker",
+        "step down",
+        "white flash"
+      ],
+      "text": "'LET'S', 'DO' and 'IT.' land with the spoken words. One flash of white, and the ident from the first second of the film plays again, this time long enough to read."
+    }
+  ],
+  "craft": {
+    "lede": [
+      "This is an advert for a team that makes adverts, so it has to be an example of what it sells. a16z's New Media group makes launch films, podcasts and events for the companies the firm invests in. In 65 seconds the film gives an opinion, shows a client list, quotes three numbers and tells one story.",
+      "The idea to study is how it changes gear. An argument in small type, a drum-driven logo run, near silence, then a person talking. Each part is a different kind of film with its own speed, and the joins are marked so clearly that you always know a new one has started. That is what makes something this fast easy to follow."
+    ],
+    "map": {
+      "lanes": [
+        {
+          "id": "story",
+          "segments": [
+            {
+              "start": 0,
+              "end": 16.6,
+              "label": "Old media, and the worry about leaving it"
+            },
+            {
+              "start": 16.6,
+              "end": 18.9,
+              "label": "The world has changed"
+            },
+            {
+              "start": 18.9,
+              "end": 35.5,
+              "label": "The work",
+              "note": "24 companies in two sets of twelve."
+            },
+            {
+              "start": 35.5,
+              "end": 42,
+              "label": "Commit, and the numbers"
+            },
+            {
+              "start": 42,
+              "end": 55.8,
+              "label": "One client, one story"
+            },
+            {
+              "start": 55.8,
+              "end": 65,
+              "label": "New stories for new founders"
+            }
+          ]
+        },
+        {
+          "id": "voices",
+          "segments": [
+            {
+              "start": 0.3,
+              "end": 6.5,
+              "label": "First speaker",
+              "kind": "interview-vo",
+              "note": "From a panel at a16z's New Media Summit."
+            },
+            {
+              "start": 6.65,
+              "end": 17.7,
+              "label": "Second speaker",
+              "kind": "interview-vo",
+              "note": "The same panel."
+            },
+            {
+              "start": 17.7,
+              "end": 34.2,
+              "label": "Logos and 'WORK IS NEVER OVER'",
+              "kind": "text"
+            },
+            {
+              "start": 34.3,
+              "end": 39.7,
+              "label": "'You can't be half and half'",
+              "kind": "interview-vo",
+              "note": "From an earlier a16z talk."
+            },
+            {
+              "start": 39.9,
+              "end": 55.6,
+              "label": "The client",
+              "kind": "interview"
+            },
+            {
+              "start": 56.1,
+              "end": 63.2,
+              "label": "'One small step for man'",
+              "kind": "archival",
+              "note": "Under the closing titles."
+            }
+          ]
+        },
+        {
+          "id": "sound",
+          "segments": [
+            {
+              "start": 0,
+              "end": 18.9,
+              "label": "Pulse under the voices",
+              "kind": "music",
+              "note": "Little bass."
+            },
+            {
+              "start": 18.9,
+              "end": 35.5,
+              "label": "Full drums",
+              "kind": "music",
+              "note": "Bass about 10 dB up; one logo per beat."
+            },
+            {
+              "start": 35.5,
+              "end": 37.3,
+              "label": "The stop",
+              "kind": "silence",
+              "note": "Near silence from about 36.0 to 36.5."
+            },
+            {
+              "start": 37.3,
+              "end": 55.7,
+              "label": "Drums under the story",
+              "kind": "music"
+            },
+            {
+              "start": 55.8,
+              "end": 65,
+              "label": "Closing music and moon-landing audio",
+              "kind": "music"
+            }
+          ]
+        },
+        {
+          "id": "picture",
+          "segments": [
+            {
+              "start": 0,
+              "end": 2.7,
+              "label": "Stage",
+              "kind": "interview"
+            },
+            {
+              "start": 2.7,
+              "end": 12,
+              "label": "Papers, computer, screens",
+              "kind": "graphics"
+            },
+            {
+              "start": 12,
+              "end": 14.2,
+              "label": "Stage",
+              "kind": "interview"
+            },
+            {
+              "start": 14.2,
+              "end": 18.9,
+              "label": "Screen room, then type",
+              "kind": "graphics"
+            },
+            {
+              "start": 18.9,
+              "end": 25.73,
+              "label": "Logos 1–12",
+              "kind": "stock"
+            },
+            {
+              "start": 25.73,
+              "end": 28.1,
+              "label": "Ident",
+              "kind": "graphics"
+            },
+            {
+              "start": 28.1,
+              "end": 35.07,
+              "label": "Logos 13–24",
+              "kind": "stock"
+            },
+            {
+              "start": 35.07,
+              "end": 37.3,
+              "label": "Black"
+            },
+            {
+              "start": 37.3,
+              "end": 42,
+              "label": "Shows and counters",
+              "kind": "archive"
+            },
+            {
+              "start": 42,
+              "end": 55.8,
+              "label": "Interview and shoot",
+              "kind": "b-roll"
+            },
+            {
+              "start": 55.8,
+              "end": 65,
+              "label": "Titles",
+              "kind": "title"
+            }
+          ]
+        }
+      ]
+    },
+    "aspects": [
+      {
+        "id": "sound",
+        "title": "One company per beat",
+        "paragraphs": [
+          "The logo run is built on a grid. The music plays at about 104 beats a minute, a beat every 0.58 seconds, and each company gets one. There are twelve, then four beats of 'WORK IS NEVER OVER', then twelve more. All but a couple of the logo cuts fall within 70 milliseconds of a beat, usually a frame or two ahead of it, and across the whole run 31 of 40 cuts do, when chance would give about ten.",
+          "The even spacing does two jobs. It lets you stop working out when the next cut will come, so all your attention goes to the name. It also treats everyone the same: SpaceX gets as long as a company you have never heard of, and some of its standing rubs off on the names around it.",
+          "The rest of the film is not cut this way. In the client story, cuts land on the beat no more often than chance, because they follow the speaker. The grid is saved for the part that is a list.",
+          "The bass is held back until the first logo, when it jumps by about 10 dB. The opening has a pulse too, but the low end is what makes 0:18.9 feel like the start."
+        ],
+        "figure": {
+          "svg": "<svg viewBox=\"0 0 860 212\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"The logo run against the beat, from 0:17.6 to 0:37.6\" font-family=\"-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif\"><text x=\"68.1\" y=\"18\" font-size=\"11.5\" fill=\"#151412\" text-anchor=\"start\">Twelve logos, twelve beats</text><text x=\"450.8\" y=\"18\" font-size=\"11.5\" fill=\"#151412\" text-anchor=\"start\">Twelve more</text><text x=\"401.5\" y=\"18\" font-size=\"11.5\" fill=\"#151412\" text-anchor=\"middle\">Four beats</text><text x=\"795.5\" y=\"18\" font-size=\"11.5\" fill=\"#151412\" text-anchor=\"middle\">Black</text><rect x=\"19.4\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#ffffff\" stroke=\"#b8b2a6\"/><text transform=\"translate(35.9 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">A16Z</text><rect x=\"44.4\" y=\"30\" width=\"22.7\" height=\"104\" fill=\"#ffffff\" stroke=\"#b8b2a6\"/><text transform=\"translate(60.2 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">NEW MEDIA</text><rect x=\"68.1\" y=\"30\" width=\"22.7\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(83.9 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">SpaceX</text><rect x=\"91.8\" y=\"30\" width=\"22.3\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(107.4 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">ElevenLabs</text><rect x=\"115.1\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(131.6 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Kalshi</text><rect x=\"140.0\" y=\"30\" width=\"22.7\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(155.9 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">fal</text><rect x=\"163.8\" y=\"30\" width=\"22.7\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(179.6 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">EliseAI</text><rect x=\"187.5\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(204.0 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Ideogram</text><rect x=\"212.4\" y=\"30\" width=\"22.3\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(228.1 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Wabi</text><rect x=\"235.7\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(252.2 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Lassie</text><rect x=\"260.7\" y=\"30\" width=\"21.5\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(275.9 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">MTS</text><rect x=\"283.2\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(299.6 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">QuiverAI</text><rect x=\"308.1\" y=\"30\" width=\"19.8\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(322.5 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Stitch</text><rect x=\"328.9\" y=\"30\" width=\"22.3\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(344.6 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Sola</text><rect x=\"450.8\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(467.3 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Rillet</text><rect x=\"475.8\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(492.2 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Lio</text><rect x=\"500.7\" y=\"30\" width=\"21.0\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(515.7 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Arc</text><rect x=\"522.8\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(539.2 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Town</text><rect x=\"547.7\" y=\"30\" width=\"22.7\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(563.6 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Unlimited</text><rect x=\"571.4\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(587.9 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Oboe</text><rect x=\"596.4\" y=\"30\" width=\"21.0\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(611.4 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Phylo</text><rect x=\"618.4\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(634.9 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Special</text><rect x=\"643.4\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(659.9 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Glif</text><rect x=\"668.4\" y=\"30\" width=\"22.7\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(684.2 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Hilbert</text><rect x=\"692.1\" y=\"30\" width=\"21.0\" height=\"104\" fill=\"#e9a45c\"/><text transform=\"translate(707.1 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Galadyne</text><rect x=\"714.1\" y=\"30\" width=\"25.6\" height=\"104\" fill=\"#f0c08c\"/><text transform=\"translate(731.4 126) rotate(-90)\" font-size=\"12\" fill=\"#151412\">Endra</text><rect x=\"352.2\" y=\"30\" width=\"26.9\" height=\"104\" fill=\"#3a4096\"/><text transform=\"translate(370.1 126) rotate(-90)\" font-size=\"12\" fill=\"#ffffff\">A16Z</text><rect x=\"380.1\" y=\"30\" width=\"8.6\" height=\"104\" fill=\"#4b52b8\"/><text transform=\"translate(388.4 126) rotate(-90)\" font-size=\"10\" fill=\"#ffffff\">WORK</text><rect x=\"389.6\" y=\"30\" width=\"10.2\" height=\"104\" fill=\"#3a4096\"/><text transform=\"translate(398.8 126) rotate(-90)\" font-size=\"10\" fill=\"#ffffff\">IS</text><rect x=\"400.9\" y=\"30\" width=\"12.7\" height=\"104\" fill=\"#4b52b8\"/><text transform=\"translate(411.2 126) rotate(-90)\" font-size=\"10\" fill=\"#ffffff\">NEVER</text><rect x=\"414.6\" y=\"30\" width=\"10.2\" height=\"104\" fill=\"#3a4096\"/><text transform=\"translate(423.7 126) rotate(-90)\" font-size=\"10\" fill=\"#ffffff\">A16Z</text><rect x=\"425.8\" y=\"30\" width=\"24.0\" height=\"104\" fill=\"#4b52b8\"/><text transform=\"translate(442.3 126) rotate(-90)\" font-size=\"12\" fill=\"#ffffff\">OVER</text><rect x=\"740.8\" y=\"30\" width=\"16.9\" height=\"104\" fill=\"#3a4096\"/><rect x=\"758.6\" y=\"30\" width=\"72.6\" height=\"104\" fill=\"#151412\"/><line x1=\"21.1\" y1=\"140\" x2=\"21.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"45.1\" y1=\"140\" x2=\"45.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"69.1\" y1=\"140\" x2=\"69.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"93.1\" y1=\"140\" x2=\"93.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"117.1\" y1=\"140\" x2=\"117.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"141.1\" y1=\"140\" x2=\"141.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"165.1\" y1=\"140\" x2=\"165.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"189.1\" y1=\"140\" x2=\"189.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"213.1\" y1=\"140\" x2=\"213.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"237.1\" y1=\"140\" x2=\"237.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"261.1\" y1=\"140\" x2=\"261.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"285.1\" y1=\"140\" x2=\"285.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"309.1\" y1=\"140\" x2=\"309.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"333.1\" y1=\"140\" x2=\"333.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"357.1\" y1=\"140\" x2=\"357.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"381.1\" y1=\"140\" x2=\"381.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"405.1\" y1=\"140\" x2=\"405.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"429.1\" y1=\"140\" x2=\"429.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"453.1\" y1=\"140\" x2=\"453.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"477.1\" y1=\"140\" x2=\"477.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"501.1\" y1=\"140\" x2=\"501.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"525.1\" y1=\"140\" x2=\"525.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"549.1\" y1=\"140\" x2=\"549.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"573.1\" y1=\"140\" x2=\"573.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"597.1\" y1=\"140\" x2=\"597.1\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"621.2\" y1=\"140\" x2=\"621.2\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"645.2\" y1=\"140\" x2=\"645.2\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"669.2\" y1=\"140\" x2=\"669.2\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"693.2\" y1=\"140\" x2=\"693.2\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"717.2\" y1=\"140\" x2=\"717.2\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><line x1=\"741.2\" y1=\"140\" x2=\"741.2\" y2=\"152\" stroke=\"#151412\" stroke-width=\"2\"/><text x=\"14.0\" y=\"170\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"start\">Beat, about 104 per minute</text><text x=\"758.6\" y=\"170\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"start\">no beat</text><text x=\"30.6\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:18</text><line x1=\"30.6\" y1=\"180\" x2=\"30.6\" y2=\"186\" stroke=\"#b8b2a6\"/><text x=\"113.8\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:20</text><line x1=\"113.8\" y1=\"180\" x2=\"113.8\" y2=\"186\" stroke=\"#b8b2a6\"/><text x=\"197.0\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:22</text><line x1=\"197.0\" y1=\"180\" x2=\"197.0\" y2=\"186\" stroke=\"#b8b2a6\"/><text x=\"280.2\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:24</text><line x1=\"280.2\" y1=\"180\" x2=\"280.2\" y2=\"186\" stroke=\"#b8b2a6\"/><text x=\"363.4\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:26</text><line x1=\"363.4\" y1=\"180\" x2=\"363.4\" y2=\"186\" stroke=\"#b8b2a6\"/><text x=\"446.6\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:28</text><line x1=\"446.6\" y1=\"180\" x2=\"446.6\" y2=\"186\" stroke=\"#b8b2a6\"/><text x=\"529.8\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:30</text><line x1=\"529.8\" y1=\"180\" x2=\"529.8\" y2=\"186\" stroke=\"#b8b2a6\"/><text x=\"613.0\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:32</text><line x1=\"613.0\" y1=\"180\" x2=\"613.0\" y2=\"186\" stroke=\"#b8b2a6\"/><text x=\"696.2\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:34</text><line x1=\"696.2\" y1=\"180\" x2=\"696.2\" y2=\"186\" stroke=\"#b8b2a6\"/><text x=\"779.4\" y=\"200\" font-size=\"11.5\" fill=\"#6f6a60\" text-anchor=\"middle\">0:36</text><line x1=\"779.4\" y1=\"180\" x2=\"779.4\" y2=\"186\" stroke=\"#b8b2a6\"/></svg>",
+          "caption": "The logo run against the beat. Each orange block is one company, blue is the ident, and the marks below are the measured beat. Company names are read from the logos on screen. The beat grid is an estimate from the isolated music.",
+          "text": [
+            "0:17.7–0:18.9: 'A16Z' and 'NEW MEDIA', one beat each.",
+            "0:18.9–0:25.7, one beat each: SpaceX, ElevenLabs, Kalshi, fal, EliseAI, Ideogram, Wabi, Lassie, MTS, QuiverAI, Stitch, Sola.",
+            "0:25.7–0:28.1, four beats: A16Z / WORK / IS / NEVER / A16Z / OVER.",
+            "0:28.1–0:35.1, one beat each: Rillet, Lio, Arc, Town, Unlimited, Oboe, Phylo, Special, Glif, Hilbert, Galadyne, Endra.",
+            "0:35.1–0:35.5: the ident starts again and is cut off. 0:35.5–0:37.3: black, no beat."
+          ]
+        },
+        "moments": [
+          {
+            "t": 18,
+            "text": "The last card before the drums."
+          },
+          {
+            "t": 20,
+            "text": "Third company, third beat."
+          },
+          {
+            "t": 26,
+            "text": "The chorus between the sets."
+          },
+          {
+            "t": 34,
+            "text": "The twenty-fourth and last."
+          },
+          {
+            "t": 36,
+            "text": "The grid stops."
+          }
+        ]
+      },
+      {
+        "id": "attention",
+        "title": "It stops so that it can go fast",
+        "paragraphs": [
+          "There are more than a hundred hard cuts in 65 seconds. That works because the film keeps clearing the screen. Plain white arrives at 0:16.6 and again at 0:49.9, black at 0:35.5, and single white frames mark several of the joins. Each one wipes away what you were looking at and says that something new is next.",
+          "The biggest of these is the stop. After 17 seconds of drums, the ident begins again as though more logos are coming, and is cut off. For about 1.8 seconds there is no picture, and for half a second almost no sound. The line on either side of it is 'You can't be half and half. The whole motion of the old world will kill you.' It is the harshest thing said in the film, and there is nothing else to pay attention to.",
+          "The center of the frame is always the place to look. Logos, words, numbers and the computer screen all sit there. The pictures behind can be anything because your eye does not have to move."
+        ],
+        "moments": [
+          {
+            "t": 17,
+            "text": "White, and a change of voice in the type."
+          },
+          {
+            "t": 36,
+            "text": "Black, and almost no sound."
+          },
+          {
+            "t": 38,
+            "text": "The number holds while the clip changes."
+          },
+          {
+            "t": 50,
+            "text": "White again, for the client's line."
+          },
+          {
+            "t": 58,
+            "text": "A two-second hold."
+          }
+        ]
+      },
+      {
+        "id": "world",
+        "title": "Everything ends up on a screen",
+        "paragraphs": [
+          "The film moves through newspapers, an old television, a desktop computer, a wall of news monitors, an LED stage and a tablet. That is a short history of how stories reach people, told by props. The captions never mention it.",
+          "The same objects are used for both sides of the argument. The computer is lit like a lamp for the old name and like a cold tube for the new logo. The control room holds newsreaders, then the firm's own titles. Changing the light and the content of one set makes a clearer before and after than two different sets would.",
+          "Scan lines, glow and soft edges are laid over the ident and most of the logo clips. Old film, stock footage, animation and interviews then look as if they came through the same tube, which hides how mixed the sources are.",
+          "There are two kinds of type. Small serif captions carry the old-media argument. From 'because the world has changed' on, the words that matter are in heavy condensed capitals that stretch to fit the frame. The change of typeface happens on the very sentence it illustrates."
+        ],
+        "moments": [
+          {
+            "t": 3,
+            "text": "Channels as objects."
+          },
+          {
+            "t": 6,
+            "text": "The old name, warm."
+          },
+          {
+            "t": 7,
+            "text": "The new logo, cold, same desk."
+          },
+          {
+            "t": 10,
+            "text": "A room of newsreaders."
+          },
+          {
+            "t": 14,
+            "text": "The same room, taken over."
+          }
+        ]
+      },
+      {
+        "id": "voices",
+        "title": "Two talks, cut into one argument",
+        "paragraphs": [
+          "The opening voices were not recorded for this film. They come from a16z's own long talks, and comparing transcripts shows how much was trimmed. Both opening lines are from a panel at the firm's New Media Summit, published as 'The Media Game Has Changed'. On the panel, the line about anxiety comes first, at about 11 minutes, and 'old media, you had very restricted channels' about a minute and a half later. The film swaps them so the setup comes before the opinion.",
+          "'You can't be half and half' is from a different talk, 'The New Media Playbook', where the full sentence is 'the whole motion of the old world will kill you in the new world'. The film stops at 'kill you'. The shorter line is stronger and also broader than what was said. 'Flood the zone' is said moments later in the same talk; here it survives as a single frame of type.",
+          "The second half hands over to a client. The client's account has a beginning, a problem and a decision: they pitched an idea, it was four weeks away, nobody had done it, let's do it. It is the only part where someone other than the firm says the work was worth doing. No speaker or project is named on screen. The shoot looks like the one World Labs describes in its 'Bringing Marble to Life' case study: a rocky tunnel opening to a sunlit mountain, shown on an LED stage, with a brief shaped together with a16z's New Media team."
+        ],
+        "moments": [
+          {
+            "t": 0,
+            "text": "Said second on the panel, first here."
+          },
+          {
+            "t": 13,
+            "text": "The opinion, moved after the setup."
+          },
+          {
+            "t": 45,
+            "text": "'What, four weeks away?'"
+          },
+          {
+            "t": 55,
+            "text": "The decision, spelled out."
+          }
+        ]
+      },
+      {
+        "id": "persuasion",
+        "title": "A list, a count, then a person",
+        "paragraphs": [
+          "The film makes its case three ways, each more specific than the last. The logos say how many companies. The numbers say how large the audience is: 317M+ impressions, 2.1M+ followers, 2M+ hours watched. The story says what it is like to work with the team. If the story came first you might wonder whether it was the only one.",
+          "The numbers are over in under five seconds, and the last one sits on top of the client who is already speaking. There is no slide of results, so it doesn't feel like a report. The cost is precision: the film doesn't say what counts as an impression or over what period, beyond 'all time'.",
+          "It shows results and process side by side. You see the finished valley, then the dark studio with one boulder in it, then the crew. For a team that wants to be hired, how it was made is part of the pitch."
+        ],
+        "moments": [
+          {
+            "t": 25,
+            "text": "Company twelve of 24."
+          },
+          {
+            "t": 38,
+            "text": "Impressions."
+          },
+          {
+            "t": 43,
+            "text": "The finished picture."
+          },
+          {
+            "t": 47,
+            "text": "The studio it was made in."
+          },
+          {
+            "t": 48,
+            "text": "The people who made it."
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "name": "Give each logo one beat",
+        "text": "Put a client list on the music's grid, one per beat, same place and same size, with a different moving picture behind each. Break it in half with a short chorus so it doesn't wear out.",
+        "t": 18.9
+      },
+      {
+        "name": "Change the type on the turn",
+        "text": "Set the first half of an argument in one quiet style, then switch typeface, size and background on the sentence where the argument turns.",
+        "t": 16.6
+      },
+      {
+        "name": "Relight the same object",
+        "text": "For a before and after, keep the camera and the object and change only the light and what is on the screen.",
+        "t": 7.1
+      },
+      {
+        "name": "Promise more, then cut to black",
+        "text": "Start the next round of a pattern and stop it dead. Put your hardest line in the gap, with no music.",
+        "t": 35
+      },
+      {
+        "name": "Let numbers run across cuts",
+        "text": "Hold a counter still in the center while the clips under it change. The figure gets time to be read without a slide of its own.",
+        "t": 37.3
+      },
+      {
+        "name": "Leave room beside the speaker",
+        "text": "Frame the last line of an interview with an empty side and let the key words step down it as they are said.",
+        "t": 54.6
+      },
+      {
+        "name": "Hide the ending in the first half second",
+        "text": "Flash the final title before the opening shot. It is too quick to read, and it makes the real one feel familiar.",
+        "t": 0
+      }
+    ],
+    "absent": "The film does not explain what the team offers, how it works with a company or what it costs. It names no speakers and doesn't say what it did for each of the 24 companies. It also depends on recognizable people and other companies' footage and marks, which a team without those relationships would need permission to use."
+  }
+}
